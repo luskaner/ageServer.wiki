@@ -1,5 +1,3 @@
-# Questions and Answers (QA)
-
 ## General
 
 **Q**: Why I cannot join another lobby but can host my own?
