@@ -6,9 +6,28 @@
 
 **A**: Make sure the host's firewall is not blocking incoming connections.
 
+**Q**: Why I cannot see my friend's lobby?
+
+**A**: Make sure the lobby is set as public, then look for the previous question. If that does not fix it, make sure the lobby's filters match the lobby's configuration.
+
 **Q**: Why I receive an error when trying to host a lobby?
 
 **A**: Make sure you are selecting "Use Local LAN server" option when creating the lobby.
+
+**Q**: Everytime I start the launcher I get an error and I'm told to run cleanup but it does not fix it, what can I do?
+
+**A**: Open the task manager and (if existing) kill the following processes:
+* agent
+* config-admin-agent (will require admin rights)
+* server
+
+**Q**: After a match ends, I can no longer create a new lobby or there are issues, why is that?
+
+**A**: When a user wants to gain an achievement, the server will not allow it (to not allow cheating) and that will cause issues unrelated to the launcher or server programs. The only solution is to restart the game (for the user that is having issues only). As a workaround, you may try not to gain achievements by, for example, allowing the use of 'cheats' in a lobby and every player using a harmless cheat at the start of the game as using cheats in-game will disable achievements altogether.
+
+**Q**: Whenever a user connects to my server I get disconnected (or the reverse), why is that?
+
+**A**: If you are using a "Custom" launcher, make sure no user share the same Steam User ID or set in the server's config file `GeneratePlatformUserId` to `true`.
 
 
 **Q**: Can you provide the so-called "custom launcher" to run the game without requiring internet?
@@ -25,6 +44,10 @@
 **Q**: The server won't start with an error of unable to listen, how do I fix it?
 
 **A**: Run `sudo setcap CAP_NET_BIND_SERVICE=+eip './server'` to give permissions to listen to 443 (HTTPS) port.
+
+**Q**: I run `server` but nothing happens, what is wrong?
+
+**A**: If you run `server` through the file explorer, it will run in the background without a window. If you want to see the output either run `server.sh` or run `server` through a terminal.
 
 
 ## macOS
