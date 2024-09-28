@@ -62,7 +62,7 @@
 
 ****Q**: I'm using the *arm64* version of the launcher but I cannot play through Steam, why?**
 
-**A**: Since the game is actually *x86-64*, a compatibility is layer is needed to run on *arm64* machines. Steam is working on it and is likely it will work soon *-ish*. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with a CPU emulation layer like [Box64](https://github.com/ptitSeb/box64) or dual-booting Windows 11 on Arm (which has CPU emulation builtin).
+**A**: Since the game is actually *x86-64*, a compatibility is layer is needed to run on *arm64* machines. Steam is working on it and is likely it will work soon *-ish*. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with a CPU emulation layer like [Box64](https://github.com/ptitSeb/box64).
 
 
 ## macOS
