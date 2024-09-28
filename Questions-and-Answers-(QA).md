@@ -40,6 +40,8 @@
 | 1.1             |      ✗       |      ✓      |           ✗              |
 | v1.2 and higher |      ✗       |      ✗      |           ✓              |
 
+*Note: This is not supported nor recommended.*
+
 ## Linux
 
 **Q**: Why I cannot join another Linux lobby or host my own?
