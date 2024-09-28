@@ -40,7 +40,7 @@
 | 1.1             |      ✗       |      ✓      |           ✗              |
 | v1.2 and higher |      ✗       |      ✗      |           ✓              |
 
-*Note: This is not supported nor recommended.*
+*Note: using an older and mismatching version is not supported nor recommended.*
 
 ## Linux
 
