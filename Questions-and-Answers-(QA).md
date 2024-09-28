@@ -32,6 +32,14 @@
 
 **A**: No, legal copyright laws don't allow me to do that as it also bypasses the need to have bought the game (and its DLC's) not just the offline requirement.
 
+**Q**: Which are the compatible launcher versions in relation to the server?
+
+| Server          | Launcher 1.0 | Launcher 1.1 | Launcher v1.2 and higher |
+|-----------------|--------------|--------------|--------------------------|
+| 1.0             |      ✓       |       ✗     |           ✗              |
+| 1.1             |      ✗       |      ✓      |           ✗              |
+| v1.2 and higher |      ✗       |      ✗      |           ✓              |
+
 ## Linux
 
 **Q**: Why I cannot join another Linux lobby or host my own?
