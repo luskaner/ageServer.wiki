@@ -49,7 +49,7 @@
 
 ****Q**: Which are the compatible launcher versions compared to the server?**
 
-Versions below v1.2 (1.0 to 1.1) require the same version for both the launcher and server. Versions at or above v1.2 work with any combination of versions.
+Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 work with any combination of versions.
 
 *Note: using an older and mismatching version is not supported nor recommended.*
 
