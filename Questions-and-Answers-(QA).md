@@ -49,11 +49,7 @@
 
 ****Q**: Which are the compatible launcher versions compared to the server?**
 
-| Server          | Launcher 1.0 | Launcher 1.1 | Launcher v1.2 and higher |
-|-----------------|--------------|--------------|--------------------------|
-| 1.0             |      ✓       |       ✗     |           ✗              |
-| 1.1             |      ✗       |      ✓      |           ✗              |
-| v1.2 and higher |      ✗       |      ✗      |           ✓              |
+Versions below v1.2 (1.0 to 1.1) require the same version for both the launcher and server. Versions at or above v1.2 work with any combination of versions.
 
 *Note: using an older and mismatching version is not supported nor recommended.*
 
@@ -84,7 +80,7 @@
 
 **A**: Steam Play/Proton which is needed to run AoE2:DE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Crossover (or Wine 9.17+ directly) without downgrading the compiler's or Steam client's version (PR's are welcome ;).
 
-## other
+## Other
 
 ****Q**: Why is there no Xbox console version of the launcher?**
 
