@@ -12,6 +12,17 @@
 
 **A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
+****Q**: What do all the binaries in server/launcher archives do?**
+
+**A**: Look for the respective README.md files:
+* [Launcher](https://github.com/luskaner/aoe2DELanServer/tree/main/launcher):
+  * [Agent](https://github.com/luskaner/aoe2DELanServer/tree/main/launcher-agent).
+  * [Config](https://github.com/luskaner/aoe2DELanServer/tree/main/launcher-config).
+  * [Config-Admin](https://github.com/luskaner/aoe2DELanServer/tree/main/launcher-config-admin).
+  * [Config-Admin-Agent](https://github.com/luskaner/aoe2DELanServer/tree/main/launcher-config-admin-agent).
+* [Server](https://github.com/luskaner/aoe2DELanServer/tree/main/server):
+  * [GenCert](https://github.com/luskaner/aoe2DELanServer/tree/main/server-genCert).
+
 ****Q**: Why I cannot join another lobby but can host my own?**
 
 **A**: Ensure the host's firewall is not blocking incoming connections.
@@ -27,9 +38,9 @@
 ****Q**: Every time I start the launcher I get an error and I'm told to run cleanup but it does not fix it, what can I do?**
 
 **A**: Open the task manager and (if existing) kill the following processes:
-* agent
-* config-admin-agent (will require admin rights)
-* server
+* agent.
+* config-admin-agent (*will require admin rights*).
+* server.
 
 ****Q**: After a match ends, I can no longer create a new lobby or there are issues, why is that?**
 
