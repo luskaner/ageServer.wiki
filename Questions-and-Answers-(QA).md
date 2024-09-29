@@ -10,7 +10,7 @@
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
-**A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority of Antiviruses do not flag it as a virus. If you are still not convinced as this is an open-source project, you may review the code and build it yourself.
+**A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
 ****Q**: Why I cannot join another lobby but can host my own?**
 
