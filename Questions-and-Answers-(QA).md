@@ -58,7 +58,7 @@
 
 **A**: No, legal copyright laws don't allow me to do that as it also bypasses the need to have bought the game (and its DLC's) not just the offline requirement.
 
-****Q**: Which are the compatible launcher versions compared to the server?**
+****Q**: Which are the compatible versions regarding the server and launcher?**
 
 Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 for both launcher and server work with any combination of versions.
 
