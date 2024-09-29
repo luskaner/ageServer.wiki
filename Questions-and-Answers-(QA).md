@@ -89,7 +89,7 @@ Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the l
 ****Q**: Why is there no MacOS version of the launcher?**
 
 
-**A**: Steam Play/Proton which is needed to run AoE2:DE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Crossover (or Wine 9.17+ directly) without downgrading the compiler's or Steam client's version (PR's are welcome ;).
+**A**: Steam Play/Proton which is needed to run AoE2:DE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Wine (9.17+) or any software based off it like Crossover, Porting Kit... without downgrading the compiler's or Steam client's version (PR's are welcome ;).
 
 ## Other
 
