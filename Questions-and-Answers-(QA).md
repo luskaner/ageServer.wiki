@@ -23,6 +23,10 @@
 * [Server](https://github.com/luskaner/aoe2DELanServer/tree/main/server):
   * [GenCert](https://github.com/luskaner/aoe2DELanServer/tree/main/server-genCert).
 
+****Q**: I run `server` but the window quickly disappears, what is wrong?**
+
+**A**: If you run `server` for the first time (and not via the `launcher`), it requires the server certificate. You may simply generate it by running `genCert` in `bin` directory.
+
 ****Q**: Why I cannot join another lobby but can host my own?**
 
 **A**: Ensure the host's firewall is not blocking incoming connections.
