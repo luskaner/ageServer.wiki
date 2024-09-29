@@ -1,5 +1,17 @@
 ## General
 
+****Q**: Do the launcher modify any game files?**
+
+**A**: No.
+
+****Q**: Can using the launcher/server get me banned?**
+
+**A**: If using the original binaries according to our ToS, it should'nt, but there are no guarantees.
+
+****Q**: My antivirus detect some of the executables as virus, why?**
+
+**A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority of Antiviruses do not flag it as a virus. If you are still not convinced as this is an open-source project, you may review the code and build it yourself.
+
 ****Q**: Why I cannot join another lobby but can host my own?**
 
 **A**: Ensure the host's firewall is not blocking incoming connections.
@@ -71,3 +83,9 @@
 
 
 **A**: Steam Play/Proton which is needed to run AoE2:DE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Crossover (or Wine 9.17+ directly) without downgrading the compiler's or Steam client's version (PR's are welcome ;).
+
+## other
+
+****Q**: Why is there no Xbox console version of the launcher?**
+
+**A**: The Xbox console is a locked down system which does not allow any of system/folder configurations changed required by the launcher. The minimum being resolving the aoe-api.worldsedgelink.com host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all.
