@@ -6,7 +6,7 @@
 
 ****Q**: Can using the launcher/server get me banned?**
 
-**A**: If using the original binaries according to our ToS, it should'nt, but there are no guarantees.
+**A**: If using the original binaries according to our ToU, it should'nt, but there are no guarantees.
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
