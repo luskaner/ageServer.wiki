@@ -33,7 +33,7 @@
 
 ****Q**: Why I can't see my friend's lobby?**
 
-**A**: Make sure the lobby is set as public, then look for the previous question. If that does not fix it, make sure the lobby's filters match the lobby's configuration.
+**A**: Make sure the lobby is set as public, then look for the previous question. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version.
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
 
