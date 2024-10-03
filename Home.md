@@ -1,1 +1,1 @@
-Welcome to the aoe2DELanServer wiki!
+Look in the sidebar for the available pages ➡️
