@@ -1,6 +1,18 @@
 ## General
 
-****Q**: Do the launcher modify any game files?**
+****Q**: Does the server communicates with the internet?**
+
+**A**: No.
+
+****Q**: Does the launcher communicates with the internet?**
+
+**A**: The only outbound connection is to *cdn.ageofempires.com* to check if the server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*).
+
+****Q**: Does the server store any data?**
+
+**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the basic request logs if enabled.
+
+****Q**: Does the launcher modify any game files?**
 
 **A**: No.
 
@@ -35,7 +47,7 @@
 
 Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 for both launcher and server work with any combination of versions.
 
-*Note: using an older and mismatching version is not supported nor recommended.*
+*Note: using an older and/or mismatching version is not supported nor recommended.*
 
 ## macOS
 
@@ -47,4 +59,4 @@ Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the l
 
 ****Q**: Why is there no Xbox console version of the launcher?**
 
-**A**: The Xbox console is a locked down system which does not allow any of system/folder configurations changed required by the launcher. The minimum being resolving the aoe-api.worldsedgelink.com host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all.
+**A**: The Xbox console is a locked down system which does not allow any of system/folder configurations changed required by the launcher. The minimum being resolving the *aoe-api.worldsedgelink.com* host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all.
