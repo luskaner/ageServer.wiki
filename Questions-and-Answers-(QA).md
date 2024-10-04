@@ -10,7 +10,7 @@
 
 ****Q**: Does the server store any data?**
 
-**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the basic request logs if enabled.
+**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the basic request logs if enabled (disabled by default).
 
 ****Q**: Does the launcher modify any game files?**
 
