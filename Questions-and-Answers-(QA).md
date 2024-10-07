@@ -6,7 +6,7 @@
 
 ****Q**: Does the launcher communicates with the internet?**
 
-**A**: The only outbound connection is to *cdn.ageofempires.com* to check if the server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*).
+**A**: The only outbound connection is to *cdn.ageofempires.com* to check if the official server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*).
 
 ****Q**: Does the server store any data?**
 
