@@ -37,11 +37,11 @@
 
 ****Q**: What do you mean with a "custom launcher"?**
 
-**A**: A Steam emulator like [Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator) that enables you to play without having connectivity to the Steam server. This might not be sufficient to play without internet as the game has additional checks in place.
+**A**: A Steam emulator like [Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator) that enables you to play without having connectivity to the Steam server. This will not be sufficient to play without internet as the game has additional checks in place. Check my other [project](https://github.com/luskaner/aoe2DELanServerLauncherCompanion) for more info and solutions.
 
 ****Q**: Can you provide the so-called "custom launcher" to run the game without requiring the internet?**
 
-**A**: No, legal copyright laws don't allow me to do that as it also bypasses the need to have bought the game (and its DLC's) not just the offline requirement.
+**A**: No, legal copyright laws don't allow me to do that as it also bypasses the need to have bought the game (and its DLC's) not just the offline requirement. However, instructions for you to download it are available in my other [project](https://github.com/luskaner/aoe2DELanServerLauncherCompanion).
 
 ****Q**: Which are the compatible versions regarding the server and launcher?**
 
