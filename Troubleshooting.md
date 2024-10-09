@@ -51,4 +51,4 @@
 
 ****Q**: I'm using the *arm64* version of the launcher but I cannot play through Steam, why?**
 
-**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it and is likely it will work soon *-ish*. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with a CPU emulation layer like [Box64](https://github.com/ptitSeb/box64).
+**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it and is likely it will work soon *-ish*. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
