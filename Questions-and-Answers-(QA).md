@@ -67,7 +67,7 @@
 
 *Note: only `aoe-api.worldsedgelink.com` (resolved to `ServerHost`) 443 on TCP is mandatory.*
 
-*Note 2: Unless otherwise stated, all is just IPv4`*.
+*Note 2: Unless otherwise stated, all is just `IPv4`*.
 
 ## macOS
 
