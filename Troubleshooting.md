@@ -29,7 +29,7 @@
 
 ****Q**: After a match ends, I can no longer create a new lobby or there are issues, why is that?**
 
-**A**: When a user wants to gain an achievement, the server will not allow it (to disallow cheating) and that will cause issues unrelated to the launcher or server programs. The only solution is to restart the game (for the user with issues only). As a workaround, you may try not to gain achievements by, for example, allowing the use of 'cheats' in a lobby and every player using a harmless cheat at the start of the game as using cheats in-game will disable achievements altogether.
+**A**: When a user wants to gain an achievement, the server will not allow it (to disallow cheating) and that will cause issues unrelated to the launcher or server programs. **You can use a configured custom launcher as shown [here](https://github.com/luskaner/aoe2DELanServerLauncherCompanion/blob/main/README.md#configuration) to fix this issue**. If you use the official game launchers, the only solution is to restart the game (for the user with issues only). As a workaround, you may try not to gain achievements by, for example, allowing the use of 'cheats' in a lobby and every player using a harmless cheat at the start of the game as using cheats in-game will disable achievements altogether.
 
 ****Q**: Whenever a user connects to my server I get disconnected (or the reverse), why is that?**
 
