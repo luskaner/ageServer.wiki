@@ -6,11 +6,11 @@
 
 ****Q**: Does the launcher communicates with the internet?**
 
-**A**: The only outbound connection is to *cdn.ageofempires.com* to check if the official server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*).
+**A**: The only outbound connection is to *cdn.ageofempires.com* to check if the official server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*). It will also try to connect to *aoe-api.worldsedgelink.com* to verify it's the LAN server, so could theoretically, in case of an issue, connect to internet.
 
 ****Q**: Does the server store any data?**
 
-**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the basic request logs if enabled (disabled by default).
+**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the basic request logs (can be disabled).
 
 ****Q**: Does the launcher modify any game files?**
 
@@ -37,26 +37,38 @@
 
 ****Q**: What do you mean with a "custom launcher"?**
 
-**A**: A Steam emulator like [Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator) that enables you to play without having connectivity to the Steam server. This will not be sufficient to play without internet as the game has additional checks in place. Check my other [project](https://github.com/luskaner/aoe2DELanServerLauncherCompanion) for more info and solutions.
+**A**: A Steam emulator like [Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator) that enables you to play without having connectivity to the Steam server. This will not be sufficient to play without internet as the game has additional checks in place. Check my other [project](https://github.com/luskaner/aoe2DELanServerLauncherCompanion) for more info and a solution.
 
 ****Q**: Can you provide the so-called "custom launcher" to run the game without requiring the internet?**
 
-**A**: No, legal copyright laws don't allow me to do that as it also bypasses the need to have bought the game (and its DLC's) not just the offline requirement. However, instructions for you to download it are available in my other [project](https://github.com/luskaner/aoe2DELanServerLauncherCompanion).
+**A**: No, legal copyright laws don't allow me to do that as it also bypasses the need to have bought the game (and its DLC's) not just the offline requirement. However, instructions for you to download (and configure) it are available in my other [project](https://github.com/luskaner/aoe2DELanServerLauncherCompanion).
 
 ****Q**: Which are the compatible versions regarding the server and launcher?**
 
-Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 for both launcher and server work with any combination of versions.
+**A**: Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 for both launcher and server work with any combination of versions.
 
 *Note: using an older and/or mismatching version is not supported nor recommended.*
 
+****Q**: Which ports do the launcher/server use?**
+
+**A**: These are the ports:
+* Server: 
+  * TCP: 443 (Inbound, Fixed) - interfaces depending on the `Hosts` set in the config.
+  * UDP: 31978 (Broadcast, Outbound, Configurable) - *same interfaces as the previous.*
+* Launcher: 
+  * TCP: 443 (Unicast, Outbound, fixed) - auto interface if it starts the server, otherwise the interface used to reach `[Server].Host` set in the config.
+  * UDP: 31978 (Inbound, Configurable) - *all interfaces*.
+
+*Note: only 443 on TCP is mandatory.*
+
 ## macOS
 
-****Q**: Why is there no MacOS version of the launcher?**
+****Q**: Why is there no launcher?**
 
-**A**: Steam Play/Proton which is needed to run AoE2:DE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Wine (9.17+) or any software based off it like Crossover, Porting Kit... without downgrading the compiler's or Steam client's version (PR's are welcome ;).
+**A**: Steam Play/Proton which is needed to run AoE2:DE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
 
 ## Other
 
 ****Q**: Why is there no Xbox console version of the launcher?**
 
-**A**: The Xbox console is a locked down system which does not allow any of system/folder configurations changed required by the launcher. The minimum being resolving the *aoe-api.worldsedgelink.com* host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all.
+**A**: The Xbox console is a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the *aoe-api.worldsedgelink.com* host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all even with *Developer mode*.
