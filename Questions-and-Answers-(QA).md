@@ -49,17 +49,20 @@
 
 *Note: using an older and/or mismatching version is not supported nor recommended.*
 
-****Q**: Which ports do the launcher/server use?**
+****Q**: Which connections, ports and network interfaces do the launcher/server use?**
 
-**A**: These are the ports:
+**A**:
 * Server: 
   * TCP: 443 (Inbound, Fixed) - interfaces depending on the `Hosts` set in the config.
   * UDP: 31978 (Broadcast, Outbound, Configurable) - *same interfaces as the previous.*
 * Launcher: 
-  * TCP: 443 (Unicast, Outbound, fixed) - auto interface if it starts the server, otherwise the interface used to reach `[Server].Host` set in the config.
+  * TCP 443 (Unicast, Outbound): 
+    * `ServerHost` (Configurable) - `ServerHost` is auto if launcher started the server, otherwise `[Server].Host` set.
+    * `aoe-api.worldsedgelink.com`: to test if the host mapping is successful. **It should be the same as the previous**.
+    * `cdn.ageofempires.com`: to test if online server is on maintenance as it would make the game not want to connect to our LAN server.
   * UDP: 31978 (Inbound, Configurable) - *all interfaces*.
 
-*Note: only 443 on TCP is mandatory.*
+*Note: only `aoe-api.worldsedgelink.com` (resolved to `ServerHost`) 443 on TCP is mandatory.*
 
 ## macOS
 
