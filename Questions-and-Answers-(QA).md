@@ -60,8 +60,8 @@
     * `ServerHost` (Configurable) - `ServerHost` is auto if launcher started the server, otherwise `[Server].Host` set.
     * `aoe-api.worldsedgelink.com`: to test if the host mapping is successful. *It should be the same as the previous*.
     * `cdn.ageofempires.com` (IPv4, IPv6): to test if online server is on maintenance as it would make the game not want to connect to our LAN server.
-  * UDP: 31978 (Inbound, Configurable) - *all interfaces*.
-  * UDP: 9999 (Broadcast, Fixed) - *only if `[Config].CanBroadcastBattleServer` resolves to `true`*:
+  * UDP: 31978 (Inbound, Configurable) - *only if `[Server].AnnouncePorts` is not empty; all interfaces*.
+  * UDP: 9999 (Broadcast, Fixed port) - *only if `[Config].CanBroadcastBattleServer` resolves to `true`*:
     * (Inbound, IPv4, IPv6) - *most priority interface.*
     * (Outbound) - *all except the most priority interface.*
 
