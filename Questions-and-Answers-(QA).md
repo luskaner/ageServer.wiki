@@ -45,7 +45,8 @@
 
 ****Q**: Which are the compatible versions regarding the server and launcher?**
 
-**A**: Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 for both launcher and server work with any combination of versions.
+**A**: Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 for both launcher and server work with any combination of versions. 
+Open a new [issue](https://github.com/luskaner/aoe2DELanServer/issues/new/choose) if you need to use an older version.
 
 *Note: using an older and/or mismatching version is not supported nor recommended.*
 
