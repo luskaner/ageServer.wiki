@@ -1,4 +1,4 @@
-## General
+# General
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
@@ -14,11 +14,7 @@
 
 ****Q**: Why I can't see my friend's lobby?**
 
-**A**: Make sure the lobby is set as public, then look for the previous question. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version.
-
-****Q**: Why do I receive an error when trying to host a lobby?**
-
-**A**: Make sure you are selecting the "Use Local LAN server" option when creating the lobby.
+**A**: Make sure the lobby is set as public, then look for the previous question. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*):
 
 ****Q**: Every time I start the launcher I get an error and I'm told to run cleanup but it does not fix it, what can I do?**
 
@@ -29,7 +25,7 @@
 
 ****Q**: After a match ends, I can no longer create a new lobby or there are issues, why is that?**
 
-**A**: When a user wants to gain an achievement, the server will not allow it (to disallow cheating) and that will cause issues unrelated to the launcher or server programs. **You can use a configured custom launcher as shown [here](https://github.com/luskaner/aoe2DELanServerLauncherCompanion/blob/main/README.md#configuration) to fix this issue**. If you use the official game launchers, the only solution is to restart the game (for the user with issues only). As a workaround, you may try not to gain achievements by, for example, allowing the use of 'cheats' in a lobby and every player using a harmless cheat at the start of the game as using cheats in-game will disable achievements altogether.
+**A**: When a user wants to gain an achievement, the server will not allow it (to disallow cheating) and that will cause issues unrelated to the launcher or server programs. **You can use a configured custom launcher as shown [here](https://github.com/luskaner/ageLANServerLauncherCompanion/blob/main/README.md#configuration) to fix this issue**. If you use the official game launchers, the only solution is to restart the game (for the user with issues only). As a workaround, you may try not to gain achievements by, for example, allowing the use of 'cheats' in a lobby and every player using a harmless cheat at the start of the game as using cheats in-game will disable achievements altogether.
 
 ****Q**: Whenever a user connects to my server I get disconnected (or the reverse), why is that?**
 
@@ -47,8 +43,20 @@
 
 ****Q**: I run `server` but nothing happens, what is wrong?**
 
-**A**: If you run `server` through the file explorer, it will run in the background without a window. If you want to see the output either run `server.sh` or run `server` through a terminal.
+**A**: If you run `server` through the file explorer, it will run in the background without a window. If you want to see the output either run `server-....sh` or run `server` through a terminal.
 
 ****Q**: I'm using the *arm64* version of the launcher but I cannot play through Steam, why?**
 
 **A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it and is likely it will work soon *-ish*. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
+
+# Age of Empires II: Definitive Edition
+
+****Q**: Why do I receive an error when trying to host a lobby?**
+
+**A**: Make sure you are selecting the "Use Local LAN server" option when creating the lobby.
+
+# Age of Empires III: Definitive Edition
+
+****Q**: Why do I receive an error when trying to host a lobby?**
+
+**A**: Make sure you are selecting the "LAN" option before creating the lobby.
