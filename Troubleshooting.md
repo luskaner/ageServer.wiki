@@ -18,7 +18,7 @@
 
 ****Q**: I receive an error shortly after hosting (or connecting to) a match, why is that?**
 
-**A**: Update your game.
+**A**: Update your game. Also, ensure the firewall is not blocking the connections.
 
 ****Q**: Every time I start the launcher I get an error and I'm told to run cleanup but it does not fix it, what can I do?**
 
