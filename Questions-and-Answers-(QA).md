@@ -45,7 +45,7 @@
 
 ****Q**: Which are the compatible versions regarding the server and launcher?**
 
-**A**: Versions below v1.2 (1.0 to 1.1) require the same *minor* version for both the launcher and server. Versions at or above v1.2 for both launcher and server work with any combination of versions. Server version 1.5 or above with a launcher version 1.2-1.4 require `[Announcement].Broadcast` set to true (*on by default*).
+**A**: Versions below v1.2 require the same *minor* version for both the launcher and server. Versions v1.2-1.4 for both launcher and server work with any combination of versions. Server version v1.5 or above with a launcher version v1.2-1.4 require `[Announcement].Broadcast` set to true (*on by default*) and having in the Server config, `Games` include `age2` (*set by default*).
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you need to use an older version.
 
 *Note: using an older and/or mismatching version is not supported nor recommended.*
@@ -71,6 +71,14 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 *Note: only `aoe-api.worldsedgelink.com` (resolved to `ServerHost`) 443 on TCP is mandatory.*
 
 *Note 2: Unless otherwise stated, all is just `IPv4`*.
+
+****Q**: Which other games could be supported in the future?**
+
+**A**: Games:
+* **Age of Empires: Definitive Edition**: easiest to support next with minimal changes.
+* **Age of Mythology: Retold**: would require extensive code changes to support.
+
+*Note: Other related games cannot be supported due to missing `BattleServer.exe` or using a web server different than World's Edge.*
 
 # macOS
 
