@@ -8,6 +8,10 @@
 
 **A**: If you run `server` for the first time (and not via the `launcher`), it requires the server certificate. You may simply generate it by running `genCert` in `bin` directory.
 
+****Q**: I cannot detect the server, how do I fix it?**
+
+**A**: Try setting in the server `[Announcement].Multicast` to `false`. If that does not work, use a direct connection setting the launcher config `[Server].Host` to the host name (or IPv4).
+
 ****Q**: Why I can't see my friend's lobby?**
 
 **A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*):
