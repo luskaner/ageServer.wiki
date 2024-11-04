@@ -8,13 +8,13 @@
 
 **A**: If you run `server` for the first time (and not via the `launcher`), it requires the server certificate. You may simply generate it by running `genCert` in `bin` directory.
 
-****Q**: Why I cannot join another lobby but can host my own?**
-
-**A**: Ensure the host's firewall is not blocking incoming connections.
-
 ****Q**: Why I can't see my friend's lobby?**
 
-**A**: Make sure the lobby is set as public, then look for the previous question. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*):
+**A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*):
+
+****Q**: Why I cannot join another lobby but can host my own?**
+
+**A**: Ensure the lobby host's firewall is not blocking incoming connections.
 
 ****Q**: I receive an error shortly after hosting (or connecting to) a match, why is that?**
 
