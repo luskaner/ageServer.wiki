@@ -4,7 +4,7 @@
 
 **A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
-****Q**: I run `server` but the window quickly disappears, what is wrong?**
+****Q**: I run `server` binary but the window quickly disappears, what is wrong?**
 
 **A**: If you run `server` for the first time (and not via the `launcher`), it requires the server certificate. You may simply generate it by running `genCert` in `bin` directory.
 
@@ -15,6 +15,10 @@
 ****Q**: Why I can't see my friend's lobby?**
 
 **A**: Make sure the lobby is set as public, then look for the previous question. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*):
+
+****Q**: I receive an error shortly after hosting (or connecting to) a match, why is that?**
+
+**A**: Update your game.
 
 ****Q**: Every time I start the launcher I get an error and I'm told to run cleanup but it does not fix it, what can I do?**
 
@@ -54,6 +58,15 @@
 ****Q**: Why do I receive an error when trying to host a lobby?**
 
 **A**: Make sure you are selecting the "Use Local LAN server" option when creating the lobby.
+
+****Q**: I don't have the option to select "Use Local LAN server" in the server dropdown when trying to host a loby, how do I fix it?**
+
+**A**: Follow the next steps:
+1. Make sure the process `BattleServer.exe` is running (e.g using Task Manager)
+2. Disable your windows firewall temporarily.
+3. Disable/De-prioritize other windows adapters (like virtual adapters) making sure your main LAN adapter priority is at the top when you run `ipconfig`. Look on the internet on how to do it.
+4. On the launcher config, set `CanBroadcastBattleServer` to `false`.
+5. Host the lobby with another PC.
 
 # Age of Empires III: Definitive Edition
 
