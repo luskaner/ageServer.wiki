@@ -74,11 +74,9 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which other games could be supported in the future?**
 
-**A**: Games:
-* **Age of Empires: Definitive Edition**: easiest to support next with minimal changes.
 * **Age of Mythology: Retold**: would require extensive code changes to support as it there would need to be a battle server launcher and the web domain changes.
 
-*Note: Other related games cannot be supported due to missing `BattleServer.exe` or using a web server different than World's Edge.*
+*Note: AoE IV cannot be supported due to missing `BattleServer.exe`.
 
 # macOS
 
