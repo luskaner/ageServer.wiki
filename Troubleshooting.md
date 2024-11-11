@@ -57,13 +57,23 @@
 
 **A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it and is likely it will work soon *-ish*. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
 
+# Age of Empires: Definitive Edition
+
+****Q**: Why do I receive an error when trying to host a lobby?**
+
+**A**: Make sure you are creating the lobby while inside the "LAN" section (button) you access directly through the main menu.
+
+****Q**: Why is the main menu button "LAN" greyed out?**
+
+**A**: Look at the answer `I don't have the option to select "Use Local LAN server"...` for AoE II.
+
 # Age of Empires II: Definitive Edition
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
 
 **A**: Make sure you are selecting the "Use Local LAN server" option when creating the lobby.
 
-****Q**: I don't have the option to select "Use Local LAN server" in the server dropdown when trying to host a loby, how do I fix it?**
+****Q**: I don't have the option to select "Use Local LAN server" in the server dropdown when trying to host a lobby, how do I fix it?**
 
 **A**: Follow the next steps:
 1. Make sure the process `BattleServer.exe` is running (e.g using Task Manager)
