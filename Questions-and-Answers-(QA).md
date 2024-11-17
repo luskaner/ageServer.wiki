@@ -74,7 +74,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which other games could be supported in the future?**
 
-* **Age of Mythology: Retold**: would require extensive code changes to support as it there would need to be a battle server launcher and the web domain changes.
+No other World's Edge games support LAN match lobbies. *AoM:RT* does indeed have a local Battle Server but no LAN lobbies. AoE IV has neither.
 
 *Note: AoE IV cannot be supported due to missing `BattleServer.exe`.
 
