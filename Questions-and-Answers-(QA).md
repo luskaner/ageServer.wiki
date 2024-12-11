@@ -46,7 +46,7 @@
 ****Q**: Which are the compatible versions regarding the server and launcher?**
 
 **A**: Versions below v1.2 require the same *minor* version for both the launcher and server. Versions v1.2-1.4 for both launcher and server work with any combination of versions. Server version v1.5 or above with a launcher version v1.2-1.4 require `[Announcement].Broadcast` set to true (*on by default*) and having in the Server config, `Games` include `age2` (*set by default*).
-Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you need to use an older version.
+Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
 *Note: using an older and/or mismatching version is not supported nor recommended.*
 
@@ -76,13 +76,11 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 No other World's Edge games support LAN match lobbies. *AoM:RT* does indeed have a local Battle Server but no LAN lobbies. AoE IV has neither.
 
-*Note: AoE IV cannot be supported due to missing `BattleServer.exe`.
-
 # macOS
 
 ****Q**: Why is there no launcher?**
 
-**A**: Steam Play/Proton which is needed to run AoE2:DE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
+**A**: Steam Play/Proton which is needed to run AoE is not available since macOS Catalina (v10.15) - which is the project's minimum version due to using Go 1.22 (the oldest supported version) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
 
 # Age of Empires II: Definitive Edition
 
