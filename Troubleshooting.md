@@ -10,7 +10,7 @@
 
 ****Q**: I cannot detect the server, how do I fix it?**
 
-**A**: Try setting in the server `[Announcement].Multicast` to `false`. If that does not work, use a direct connection setting the launcher config `[Server].Host` to the host name (or IPv4).
+**A**: Ensure the firewall is not preventing the communication (*see `QA` for the specific ports and protocols*). Try setting in the server `[Announcement].Multicast` to `false`. If that does not work, use a direct connection setting the launcher config `[Server].Host` to the host name (or IPv4).
 
 ****Q**: Why I can't see my friend's lobby?**
 
