@@ -6,7 +6,7 @@
 
 ****Q**: I run `server` binary but the window quickly disappears, what is wrong?**
 
-**A**: If you run `server` for the first time (and not via the `launcher`), it requires the server certificate. You may simply generate it by running `genCert` in `bin` directory.
+**A**: If you run `server` for the first time (and not via the `launcher`), the required server certificate might not have been generated. You may simply generate it by running `genCert` in `bin` directory.
 
 ****Q**: I cannot detect the server, how do I fix it?**
 
@@ -55,7 +55,7 @@
 
 ****Q**: I'm using the *arm64* version of the launcher but I cannot play through Steam, why?**
 
-**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it and is likely it will work soon *-ish*. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
+**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it already. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
 
 # Age of Empires: Definitive Edition
 
