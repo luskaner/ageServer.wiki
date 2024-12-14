@@ -41,10 +41,6 @@
 
 ## Linux
 
-****Q**: Why can I not join another Linux lobby or host my own?**
-
-**A**: Make sure you are using the latest Proton Experimental configuring it in the game's properties on Steam.
-
 ****Q**: The server won't start with an error of unable to listen, how do I fix it?**
 
 **A**: Run `sudo setcap CAP_NET_BIND_SERVICE=+eip './server'` to give permissions to listen to the 443 (HTTPS) port.
