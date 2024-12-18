@@ -41,7 +41,7 @@
 
 ## Windows
 
-****Q**: Launcher exists after `aoe-api.worldsedgelink.com must have been trusted automatically at this point.`, how do I fix it?**
+****Q**: Launcher exits after `aoe-api.worldsedgelink.com must have been trusted automatically at this point.`, how do I fix it?**
 
 **A**: Run `sfc /SCANFILE=C:\windows\System32\curl.exe` in an elevated shell.
 
