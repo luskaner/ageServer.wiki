@@ -39,12 +39,6 @@
 
 **A**: If you are using a "Custom" launcher, make certain no user shares the same Steam User ID or set in the server's config file `GeneratePlatformUserId` to `true`.
 
-## Windows
-
-****Q**: Launcher exits after `aoe-api.worldsedgelink.com must have been trusted automatically at this point.`, how do I fix it?**
-
-**A**: Run `sfc /SCANFILE=C:\windows\System32\curl.exe` in an elevated shell.
-
 ## Linux
 
 ****Q**: The server won't start with an error of unable to listen, how do I fix it?**
