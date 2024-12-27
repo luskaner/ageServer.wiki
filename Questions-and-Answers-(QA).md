@@ -22,7 +22,11 @@
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
-**A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
+**A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
+
+****Q**: How (in Windows) do I disable the dialog that asks for confirmation when I try to run an executable/script?**
+
+**A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and **unblock** them.
 
 ****Q**: What do all the binaries in server/launcher archives do?**
 
@@ -80,7 +84,7 @@ No other World's Edge games support LAN match lobbies. *AoM:RT* does indeed have
 
 ****Q**: Why is there no launcher?**
 
-**A**: Steam Play/Proton which is needed to run AoE is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that. However, it might be possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
+**A**: Steam Play/Proton which is needed to run AoE is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that. However, it could be made possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
 
 # Age of Empires II: Definitive Edition
 
