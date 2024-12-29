@@ -78,7 +78,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which other games could be supported in the future?**
 
-No other World's Edge games support LAN match lobbies. *AoM:RT* does indeed have a local Battle Server but no LAN lobbies. *AoE IV* has neither.
+No other World's Edge games support LAN match lobbies. *Age of Mythology: Retold* does indeed have a local Battle Server but no LAN lobbies support. *Age of Empires IV: Anniversary Edition* has neither.
 
 # macOS
 
