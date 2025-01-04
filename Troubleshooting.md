@@ -39,6 +39,14 @@
 
 **A**: If you are using a "Custom" launcher, make certain no user shares the same Steam User ID or set in the server's config file `GeneratePlatformUserId` to `true`.
 
+****Q**: Launcher exits with the error `Failed to backup metadata`, how do I fix it?**
+
+**A**: Try running the proper `cleanup-...` script and re-running the launcher, if that does not work, disable temporarily backing up the metadata by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata` to `false`. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it.
+
+****Q**: Launcher exits with the error `Failed to backup profiles`, how do I fix it?**
+
+**A**: Try running the proper `cleanup-...` script and re-running the launcher, if that does not work, disable temporarily backing up the profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateProfiles` to `false`. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it.
+
 ## Linux
 
 ****Q**: The server won't start with an error of unable to listen, how do I fix it?**
