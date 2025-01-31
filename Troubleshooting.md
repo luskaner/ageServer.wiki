@@ -24,7 +24,7 @@
 
 **A**: Update your game. Also, ensure the firewall is not blocking the connections.
 
-****Q**: Every time I start the launcher I get an error and I'm told to run cleanup but it does not fix it, what can I do?**
+****Q**: Every time I start the launcher I get an error, what can I do?**
 
 **A**: Open the task manager and (if existing) kill the following processes:
 * agent.
@@ -45,11 +45,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: Launcher exits with the error `Failed to backup` `metadata` or `profiles`, how do I fix it?**
 
-**A**: Try running the proper `cleanup-...` script and re-running the launcher, if that does not work, disable temporarily backing up the metadata/profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata`/`IsolateProfiles` to `false`. Also if you have enabled the Ransom protection in Windows Defender please add `%USERPROFILE%\Games` as a folder exception. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it otherwise. 
-
-****Q**: Running the `cleanup_...` shell script there are bunch of 'Failed...' how do I fix it?**
-
-**A**: In general, these errors can be ignored as it will try to revert configurations that were not even changed in the first place.
+**A**: Disable temporarily backing up the metadata/profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata`/`IsolateProfiles` to `false`. Also if you have enabled the Ransom protection in Windows Defender please add `%USERPROFILE%\Games` as a folder exception. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it otherwise. 
 
 ## Linux
 
