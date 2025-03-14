@@ -90,6 +90,6 @@ No other World's Edge games support LAN match lobbies (or have been superseeded)
 
 ## Other
 
-****Q**: Why is there no Xbox console version of the launcher?**
+****Q**: Why is there no Console console version of the launcher?**
 
-**A**: The Xbox console is a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the *aoe-api.worldsedgelink.com* host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all even with *Developer mode*.
+**A**: The consoles are a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the *aoe-api.worldsedgelink.com* host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all.
