@@ -76,6 +76,14 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 *Note 2: Unless otherwise stated, all is just `IPv4`*.
 
+****Q**: Which versions of the games are supported?**
+
+* AoE I: DE: Stay on the last version for best compatibility (as is no longer being developed).
+* AoE II: DE: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. You need `1.7.2` (or higher) for versions at or after update 141935.
+* AoE III: DE: Stay on the last version for best compatibility (as development is very scarce).
+
+Note: Support for versions before 2024 (or late 2023) is experimental but working as of version `1.7.2`.
+
 ****Q**: Which other games could be supported in the future?**
 
 No other World's Edge games support LAN match lobbies (or have been superseeded). *Age of Mythology: Retold* does indeed have a local Battle Server but no LAN lobbies support. *Age of Empires IV: Anniversary Edition* has neither. *Age of Mythology: Extended Edition* and *Age of Empires II: HD Edition* have been superseeded (and abandoned) so support is out of scope.
