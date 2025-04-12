@@ -33,7 +33,7 @@
 
 If you are not confortable doing that, just restart your computer.
 
-Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows\System32\Drivers\etc\hosts`) with Notepad with administrador rights and delete any lines with `#ageLANServer` and finally, open `certlm.msc` -> `Personal` -> `Certificates`; remove any with name `aoe-api.worldsedgelink.com`.
+Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows\System32\Drivers\etc\hosts`) with Notepad with administrador rights and delete any lines with `#ageLANServer` and finally, open `certlm.msc` -> `Personal` -> `Certificates`; remove any with name `aoe-api.worldsedgelink.com` or `ageLANServer`.
 
 ****Q**: After running the launcher I can't no longer access the official server, what can I do?**
 
