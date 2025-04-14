@@ -1,8 +1,8 @@
 # General
 
-****Q**: My antivirus detect some of the executables as virus, why?**
+****Q**: My antivirus detect some of the executables as virus, how do I proceed?**
 
-**A**: There are no viruses, some antivirus can falsely detect some files as virus, likely due to being programmed in the Go language. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
+**A**: Please look for your antivirus documentation on how to add an exception (see QA on why this occurs).
 
 ****Q**: I run `server` binary but the window quickly disappears, what is wrong?**
 
