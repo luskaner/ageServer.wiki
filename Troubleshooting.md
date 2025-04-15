@@ -92,7 +92,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: The mod browser does not work, how do I install mods?**
 
-**A**: You can only search and install mods online when using the official launcher. If you want to use them on other profiles when not using the official launcher, simply copy a given mod folder from `%userprofile%\Age of Empires 2 DE\<profileId>\mods\subscribed` to `%userprofile%\Age of Empires 2 DE\<profileId>\mods\local`. See [here](https://support.ageofempires.com/hc/en-us/articles/360050397471-Scenario-Mods-Download-and-Installation-Instructions) for more information.
+**A**: You can only search and install mods online when using the official launcher. If you want to use them on other profiles when not using the official launcher, simply copy a given mod folder from `%userprofile%\Age of Empires 2 DE\<profileIdSource>\mods\subscribed` to `%userprofile%\Age of Empires 2 DE\<profileIdDestination>\mods\local`. See [here](https://support.ageofempires.com/hc/en-us/articles/360050397471-Scenario-Mods-Download-and-Installation-Instructions) for more information.
 
 # Age of Empires III: Definitive Edition
 
