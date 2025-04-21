@@ -61,7 +61,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: If you run `server` through the file explorer, it will run in the background without a window. If you want to see the output either run `server-....sh` or run `server` through a terminal.
 
-****Q**: I'm using the *arm64* version of the launcher but I cannot play through Steam, why?**
+****Q**: I'm using the *arm64* version of the launcher but I cannot play, why?**
 
 **A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it already. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
 
