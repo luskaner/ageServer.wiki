@@ -49,7 +49,16 @@
 
 ****Q**: Which are the compatible versions regarding the server and launcher?**
 
-**A**: Versions below v1.2 require the same *minor* version for both the launcher and server. Versions v1.2-1.4 for both launcher and server work with any combination of versions. Server version v1.5 or above with a launcher version v1.2-1.4 require `[Announcement].Broadcast` set to true (*on by default*) and having in the Server config, `Games` include `age2` (*set by default*).
+**A**: See this table:
+
+| Server           | Launcher               | Notes                                                                        |
+|------------------|------------------------|------------------------------------------------------------------------------|
+| 1.0.X - 1.1.X    | Matching minor version | -                                                                            |
+| v1.2.X - v1.4.X  | v1.2.X - v1.4.X        | -                                                                            |
+| v1.5.X - v1.7.1  | v1.2.X - v1.4.X        | Requires server `[Announcement].Broadcast` set to true and `Games` include `age2`.  |
+| v1.5.X - v1.7.1  | v1.5.X - v1.7.1        | -                                                                            |
+| v1.7.2 or higher | v1.7.2 or higher       | -                                                                            |
+
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
 *Note: using an older and/or mismatching version is not supported nor recommended.*
