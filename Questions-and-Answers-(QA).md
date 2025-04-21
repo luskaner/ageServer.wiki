@@ -78,11 +78,11 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which versions of the games are supported?**
 
+As of v1.7.2 experimental (older than late 2023) support for all versions is added, however:
+
 * AoE I: DE: Stay on the last version for best compatibility (as is no longer being developed).
 * AoE II: DE: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. You need `1.7.2` (or higher) for versions at or after update 141935.
 * AoE III: DE: Stay on the last version for best compatibility (as development is very scarce).
-
-Note: Support for versions before 2024 (or late 2023) is experimental but working as of version `1.7.2`.
 
 ****Q**: Which other games could be supported in the future?**
 
