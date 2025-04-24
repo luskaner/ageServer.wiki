@@ -2,27 +2,27 @@
 
 ****Q**: My antivirus detect some of the executables as virus, how do I proceed?**
 
-**A**: Please look for your antivirus documentation on how to add an exception (see QA on why this occurs).
+**A**: Please look for your antivirus documentation on how to add an exception (see [QA](https://github.com/luskaner/ageLANServer/wiki/Questions-and-Answers-(QA)) on why this occurs).
 
 ****Q**: I run `server` binary but the window quickly disappears, what is wrong?**
 
-**A**: If you run `server` for the first time (and not via the `launcher`), the required server certificate might not have been generated. You may simply generate it by running `genCert` in `bin` directory.
+**A**: If you run `server` for the first time, the required server certificate would not be there. You may simply generate it by running `genCert` in `bin` directory.
 
 ****Q**: I cannot detect the server, how do I fix it?**
 
-**A**: Ensure the firewall is not preventing the communication (*see `QA` for the specific ports and protocols*). Try setting in the server `[Announcement].Multicast` to `false`. If that does not work, use a direct connection setting the launcher config `[Server].Host` to the host name (or IPv4).
+**A**: Ensure the firewall is not preventing the communication (*see [QA](https://github.com/luskaner/ageLANServer/wiki/Questions-and-Answers-(QA)) for the specific ports and protocols*). Try setting in the server `[Announcement].Multicast` to `false`. If that does not work, use a direct connection setting the launcher config `[Server].Host` to the host name (or IPv4).
 
 ****Q**: Why I can't see my friend's lobby?**
 
-**A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not fix it, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*).
+**A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not work, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*). Hidden or virtual network adapter might also cause problems.
 
 ****Q**: Why I cannot join another lobby but can host my own?**
 
-**A**: Ensure the lobby host's firewall is not blocking incoming connections.
+**A**: Ensure the lobby host's firewall is not blocking incoming connections and the host. The host hidden or virtual network adapters might also cause problems.
 
 ****Q**: I receive an error shortly after hosting (or connecting to) a match, why is that?**
 
-**A**: Update your game. Also, ensure the firewall is not blocking the connections.
+**A**: Update your game. Also, ensure the firewall is not blocking the connections. The host hidden or virtual network adapters might also cause problems.
 
 ****Q**: Every time I start the launcher I get an error, what can I do?**
 
@@ -86,7 +86,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 **A**: Follow the next steps:
 1. Make sure the process `BattleServer.exe` is running (e.g using Task Manager)
 2. Disable your windows firewall temporarily.
-3. Disable/De-prioritize other windows adapters (like virtual adapters) making sure your main LAN adapter priority is at the top when you run `ipconfig`. Look on the internet on how to do it.
+3. Disable/De-prioritize other windows adapters (including hidden ones and virtual adapters) making sure your main LAN adapter priority is at the top when you run `ipconfig`. Look on the internet on how to do it.
 4. On the launcher config, set `CanBroadcastBattleServer` to `false`.
 5. Host the lobby with another PC.
 
