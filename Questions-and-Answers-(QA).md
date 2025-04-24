@@ -22,7 +22,7 @@
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
-**A**: There are no viruses, some antivirus can falsely detect some files as virus. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
+**A**: There are no viruses, some antivirus can falsely detect some binaries as virus. Being programmed in Go some antivirus detect it as malware. Also, the launcher binaries are more likely to be detected due to modifying the host file and the certificate store. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
 ****Q**: How (in Windows) do I disable the dialog that asks for confirmation when I try to run an executable/script?**
 
