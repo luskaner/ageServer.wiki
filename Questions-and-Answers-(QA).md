@@ -26,7 +26,7 @@
 
 ****Q**: How (in Windows) do I disable the dialog that asks for confirmation when I try to run an executable/script?**
 
-**A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and **unblock** them.
+**A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
 
 ****Q**: What do all the binaries in server/launcher archives do?**
 
@@ -63,7 +63,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 *Note: using an older and/or mismatching version is not supported nor recommended.*
 
-****Q**: Which connections do the launcher/server use?**
+****Q**: Which connections do the launcher/server make?**
 
 **A**:
 * Server: 
@@ -77,7 +77,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
     * `cdn.ageofempires.com` (IPv4, IPv6): to test if online server is on maintenance as it would make the game not want to connect to our LAN server.
   * UDP: 31978 (Broadcast, Inbound, Configurable) - *only if `[Server].AnnouncePorts` is not empty; all interfaces*.
   * UDP: 31978 (Multicast, Inbound, Configurable) - *only if `[Server].AnnounceMulticastGroups` is not empty; all interfaces*.
-  * UDP: 9999 (Broadcast, Fixed port) - *only if `[Config].CanBroadcastBattleServer` resolves to `true`*:
+  * UDP: 9999 (AoE II-III) / 8888 (AoE I), (Broadcast, Fixed port) - *only if `[Config].CanBroadcastBattleServer` resolves to `true`*:
     * (Inbound, IPv4, IPv6) - *most priority interface.*
     * (Outbound) - *all except the most priority interface.*
 
@@ -101,7 +101,7 @@ No other World's Edge games support LAN match lobbies (or have been superseeded)
 
 ****Q**: Why is there no launcher?**
 
-**A**: Steam Play/Proton which is needed to run AoE is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that. However, it could be made possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
+**A**: Steam Proton (windows compatibility layer) which is needed to run AoE is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that. However, it could be made possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
 
 # Age of Empires II: Definitive Edition
 
@@ -109,4 +109,4 @@ No other World's Edge games support LAN match lobbies (or have been superseeded)
 
 ****Q**: Why is there no Console console version of the launcher?**
 
-**A**: The consoles are a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the *aoe-api.worldsedgelink.com* host to the LAN server (which could be worked around by using a local and custom DNS server), and installing a CA certificate which is not possible at all.
+**A**: The consoles are a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the host(s) to the LAN server (which could be worked around by using a local and custom DNS server), and installing a certificate which is not possible at all.
