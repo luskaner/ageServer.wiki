@@ -22,11 +22,7 @@
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
-**A**: There are no viruses, some antivirus can falsely detect some binaries as virus. Being programmed in Go some antivirus detect it as malware. Also, the launcher binaries are more likely to be detected due to modifying the host file and the certificate store. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
-
-****Q**: How (in Windows) do I disable the dialog that asks for confirmation when I try to run an executable/script?**
-
-**A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
+**A**: There are no viruses, some antivirus can falsely detect some binaries as virus. Being programmed in Go, some antivirus detect it as malware. Also, the launcher binaries are more likely to be detected due to modifying the host file and the certificate store. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
 ****Q**: What do all the binaries in server/launcher archives do?**
 
@@ -87,21 +83,34 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which versions of the games are supported?**
 
-As of v1.7.2 experimental (older than late 2023) support for all versions is added, however:
+As of v1.7.2, experimental (older than late 2023) support for all versions is added, however:
 
-* AoE I: DE: Stay on the last version for best compatibility (as is no longer being developed).
+* AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
 * AoE II: DE: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. You need `1.7.2` (or higher) for versions at or after update 141935.
-* AoE III: DE: Stay on the last version for best compatibility (as development is very scarce).
 
 ****Q**: Which other games could be supported in the future?**
 
-No other World's Edge games support LAN match lobbies (or have been superseeded). *Age of Mythology: Retold* does indeed have a local Battle Server but no LAN lobbies support. *Age of Empires IV: Anniversary Edition* has neither. *Age of Mythology: Extended Edition* and *Age of Empires II: HD Edition* have been superseeded (and abandoned) so support is out of scope.
+No other current World's Edge games support LAN match lobbies (or have been superseeded). *Age of Mythology: Retold* does indeed have a local Battle Server but no LAN lobbies support. *Age of Empires IV: Anniversary Edition* has neither. Original versions or previous remasters are out of scope.
+
+# Windows
+
+****Q**: How do I disable the dialog that asks for confirmation when I try to run an executable/script?**
+
+**A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
+
+****Q**: Can I run the software in Windows 7/Windows 8?**
+
+While not supported officially by either this software, the games themselves, nor the Steam/Windows Store clients, you can probably make it run. You can try the following:
+
+* Get a proper (often old version) Steam version of the game and use a Steam emulator or similar Steam-less solution.
+* Use `v1.7.2` or higher version of the my software. In order to run my software, see the next point or, alternatively, you may need to [build it](https://github.com/thongtech/go-legacy-win7) or [patch it](https://github.com/stunndard/golangwin7patch)
+* Use [VxKex](https://github.com/i486/VxKex).
 
 # macOS
 
 ****Q**: Why is there no launcher?**
 
-**A**: Steam Proton (windows compatibility layer) which is needed to run AoE is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that. However, it could be made possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
+**A**: Steam Proton (windows compatibility layer) which is needed to run *Age* games is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that (neither Go compiler). However, it could be made possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
 
 # Age of Empires II: Definitive Edition
 
