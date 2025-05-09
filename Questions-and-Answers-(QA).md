@@ -103,7 +103,7 @@ No other current World's Edge games support LAN match lobbies (or have been supe
 While not supported officially by either this software, the games themselves, nor the Steam/Windows Store clients, you can probably make it run. You can try the following:
 
 * Get a proper (often old version) Steam version of the game and use a Steam emulator or similar Steam-less solution.
-* Use `v1.7.2` or higher version of the my software. In order to run my software, see the next point or, alternatively, you may need to [build it](https://github.com/thongtech/go-legacy-win7) or [patch it](https://github.com/stunndard/golangwin7patch)
+* Use `v1.7.2` or higher version of the my software. In order to run my software, see the next point or, alternatively, you may need to [build it](https://github.com/thongtech/go-legacy-win7) or [patch it](https://github.com/stunndard/golangwin7patch).
 * Use [VxKex](https://github.com/i486/VxKex).
 
 # macOS
