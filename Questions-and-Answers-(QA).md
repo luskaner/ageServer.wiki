@@ -98,7 +98,7 @@ No other current World's Edge games support LAN match lobbies (or have been supe
 
 **A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
 
-****Q**: Can I run the software in Windows 7/Windows 8?**
+****Q**: Can I run the software in Windows 7/Windows 8 (both 64-bit)?**
 
 While not supported officially by either this software, the games themselves, nor the Steam/Windows Store clients, you can probably make it run. You can try the following:
 
