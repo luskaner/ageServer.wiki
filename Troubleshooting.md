@@ -85,10 +85,11 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: Follow the next steps:
 1. Make sure the process `BattleServer.exe` is running (e.g using Task Manager)
-2. Disable your windows firewall temporarily.
+2. Disable your firewall temporarily.
 3. Disable/De-prioritize other windows adapters (including hidden ones and virtual adapters) making sure your main LAN adapter priority is at the top when you run `ipconfig`. Look on the internet on how to do it.
 4. On the launcher config, set `CanBroadcastBattleServer` to `false`.
-5. Host the lobby with another PC.
+
+If nothing else works, you will need to host the lobby with another PC.
 
 ****Q**: The mod browser does not work, how do I install mods?**
 
