@@ -93,11 +93,11 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 3. Disable/De-prioritize other windows adapters (including hidden ones and virtual adapters) making sure your main LAN adapter priority is at the top when you run `ipconfig`. Look on the internet on how to do it.
 4. On the launcher config, set `CanBroadcastBattleServer` to `false`.
 
+If nothing else works, you will need to host the lobby with another PC.
+
 ****Q**: When creating a lobby the option is greyed out and there is a loading spinner, how do I fix it?**
 
 **A**: *See previous answer.*
-
-If nothing else works, you will need to host the lobby with another PC.
 
 ****Q**: The mod browser does not work, how do I install mods?**
 
