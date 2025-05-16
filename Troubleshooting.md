@@ -51,6 +51,10 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: Disable temporarily backing up the metadata/profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata`/`IsolateProfiles` to `false`. Also if you have enabled the Ransom protection in Windows Defender please add `%USERPROFILE%\Games` as a folder exception. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it otherwise. 
 
+****Q**: Can I run multiple instances of the same game on the same PC?**
+
+**A**: The server will work (unless using an old version with `GeneratePlatformUserId` enabled) however, there is no support for it in the launcher and you will likely find issues with the games themselves.
+
 ## Linux
 
 ****Q**: The server won't start with an error of unable to listen, how do I fix it?**
