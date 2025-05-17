@@ -92,13 +92,12 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 2. Disable your firewall temporarily.
 3. Disable/De-prioritize other windows adapters (including hidden ones and virtual adapters) making sure your main LAN adapter priority is at the top when you run `ipconfig`. Look on the internet on how to do it.
 4. On the launcher config, set `CanBroadcastBattleServer` to `false`.
-5. If you are using a custom launcher try a different (newer maybe) version, or as a test, use the official Steam/Xbox launchers. If you are also using DLL's, you can try to remove them.
 
 If nothing else works, you will need to host the lobby with another PC.
 
 ****Q**: When creating a lobby the option is greyed out and there is a loading spinner, how do I fix it?**
 
-**A**: *See previous answer.*
+**A**: *See previous answer.* Also, if you are using a custom launcher try a different (newer maybe) version, or as a test, use the official Steam/Xbox launchers. If you are also using DLL's, you can try to remove them.
 
 ****Q**: The mod browser does not work, how do I install mods?**
 
