@@ -18,7 +18,7 @@
 
 ****Q**: Why I cannot join another lobby but can host my own?**
 
-**A**: Ensure the lobby host's firewall is not blocking incoming connections and the host. The host hidden or virtual network adapters might also cause problems.
+**A**: Ensure the lobby host's firewall is not blocking incoming connections and the host. The hidden or virtual network adapters might also cause problems.
 
 ****Q**: I receive an error shortly after hosting (or connecting to) a match, why is that?**
 
