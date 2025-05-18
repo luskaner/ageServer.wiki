@@ -67,7 +67,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: I'm using the *arm64* version of the launcher but I cannot play, why?**
 
-**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it already. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
+**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it already. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with Wine 10+ and the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
 
 # Age of Empires: Definitive Edition
 
