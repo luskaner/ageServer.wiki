@@ -2,7 +2,7 @@
 
 ****Q**: Can I play online?**
 
-**A**: A third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution nmust support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 8 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Linux support and being free so everyone can join.
+**A**: A third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution nmust support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 8 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Windows and Linux support and being free so everyone can join.
 
 *Note 1: Support is not provided with these software.*
 
