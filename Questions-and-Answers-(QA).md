@@ -8,6 +8,17 @@
 
 *Note 2: See the [terms](https://github.com/luskaner/ageLANServer?tab=readme-ov-file#additional-terms-of-use-for-the-downloadable-package) to understand when this is acceptable.*
 
+****Q**: Can I use the server without launcher?**
+
+**A**: Absolutely, you will need to make sure the system resolves the server domain to the server IP instead of the official one:
+* Game before late 2023: `aoe-api.reliclink.com` with server version v1.7.3 or later.
+* Game after late 2023: `aoe-api.worldsedgelink.com`.
+* AoE II: DE after march 2025: `pb-live-release1-api.worldsedgelink.com` with server version v1.7.3 or later.
+
+Also, you must trust the server certificate (as stored in `resources/certificates/cert.pem`). 
+
+Note: If using a compatible custom Steam launcher, you may use [this](https://github.com/luskaner/ageLANServerLauncherCompanion#age-fake-host).
+
 ****Q**: Does the server communicates with the internet?**
 
 **A**: No.
