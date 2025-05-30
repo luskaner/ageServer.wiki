@@ -27,7 +27,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the launcher communicates with the internet?**
 
-**A**: The only outbound connection is to *cdn.ageofempires.com* to check if the official server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*). It will also try to connect to *aoe-api.reliclink.com*, *aoe-api.worldsedgelink.com* and *pb-live-release1-api.worldsedgelink.com* to verify it's the LAN server, so could theoretically, in case of an issue, connect to internet.
+**A**: The only outbound connections is to check for possible hosts mappings. *cdn.ageofempires.com* is checked to verify if the official server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*). It will also try to connect to *aoe-api.reliclink.com*, *aoe-api.worldsedgelink.com* and *pb-live-release1-api.worldsedgelink.com* to verify it's the LAN server, so could theoretically, in case of an issue, connect to internet.
 
 ****Q**: Does the server store any data?**
 
@@ -90,7 +90,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 * Launcher: 
   * TCP 443 (Unicast, Outbound): 
     * `ServerHost` (Configurable) - `ServerHost` is auto if launcher started the server, otherwise `[Server].Host` set.
-    * `aoe-api.reliclink.com`, `aoe-api.worldsedgelink.com`, and `pb-live-release1-api.worldsedgelink.com`: to test if the host mapping is successful. *It should be the same as the previous*.
+    * `aoe-api.reliclink.com`, `aoe-api.worldsedgelink.com`, and `pb-live-release1-api.worldsedgelink.com` (IPv4, IPv6): to test if the host mapping is successful. *It should be the same as the previous*.
     * `cdn.ageofempires.com` (IPv4, IPv6): to test if online server is on maintenance as it would make the game not want to connect to our LAN server.
   * UDP: 31978 (Broadcast, Inbound, Configurable) - *only if `[Server].AnnouncePorts` is not empty; all interfaces*.
   * UDP: 31978 (Multicast, Inbound, Configurable) - *only if `[Server].AnnounceMulticastGroups` is not empty; all interfaces*.
@@ -137,6 +137,6 @@ While not supported officially by either this software, the games themselves, no
 
 ## Other
 
-****Q**: Why is there no Console console version of the launcher?**
+****Q**: Why is there no console version of the launcher?**
 
 **A**: The consoles are a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the host(s) to the LAN server (which could be worked around by using a local and custom DNS server), and installing a certificate which is not possible at all.
