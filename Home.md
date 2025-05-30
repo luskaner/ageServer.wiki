@@ -1,1 +1,1 @@
-Look in the sidebar for the available pages ➡️
+Look in the Pagés section for the available pages ➡️
