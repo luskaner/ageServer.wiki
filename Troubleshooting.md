@@ -6,7 +6,7 @@
 
 ****Q**: I run `server` binary but the window quickly disappears, what is wrong?**
 
-**A**: If you run `server` for the first time, the required server certificate would not be there. You may simply generate it by running `genCert` in `bin` directory.
+**A**: If `server` is ran for the first time, the required server certificate will be missing. You may simply generate it by running `genCert` in `bin` directory.
 
 ****Q**: I cannot detect the server, how do I fix it?**
 
@@ -14,7 +14,7 @@
 
 ****Q**: Why I can't see my friend's lobby?**
 
-**A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not work, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*). Hidden or virtual network adapter might also cause problems.
+**A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not work, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*). Hidden or virtual network adapters might also cause problems.
 
 ****Q**: Why I cannot join another lobby but can host my own?**
 
@@ -53,7 +53,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: Can I run multiple instances of the same game on the same PC?**
 
-**A**: The server will work (unless using an old version with `GeneratePlatformUserId` enabled) however, there is no support for it in the launcher and you will likely find issues with the games themselves.
+**A**: The server will work (unless using an old version with `GeneratePlatformUserId` enabled). However, there is no support for it in the launcher and you will likely find issues with the games themselves.
 
 ## Linux
 
