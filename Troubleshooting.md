@@ -55,6 +55,10 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: The server will work (unless using an old version with `GeneratePlatformUserId` enabled). However, there is no support for it in the launcher and you will likely find issues with the games themselves.
 
+****Q**: I cannot run the server on my PC as I already have an application listening on TCP port 443, what can I do?**
+
+**A**: The port is not configurable, you might be able to run it listening to another network interface or using a Virtualization software with Bridged network mode. As a last resort, just run it on one of the other PC's of the people you play with.
+
 ## Linux
 
 ****Q**: The server won't start with an error of unable to listen, how do I fix it?**
