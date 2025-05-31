@@ -131,7 +131,7 @@ While not supported officially by either this software, the games themselves, no
 
 ****Q**: Why is there no launcher?**
 
-**A**: Steam Proton (windows compatibility layer) which is needed to run *Age* games is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that (neither Go compiler). However, it could be made possible to run the game through Wine (**9.17+**) or any software based off it like CrossOver, Porting Kit... etc. *PR's are welcome ;)*.
+**A**: Steam Proton (windows compatibility layer) which is needed to run *Age* games is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that (neither Go compiler). However, it could be made possible to run the game through Wine or any software based off it like CrossOver, Porting Kit... etc. *Contributions are welcome ;)*.
 
 # Age of Empires II: Definitive Edition
 
