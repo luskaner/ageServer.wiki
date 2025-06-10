@@ -11,9 +11,9 @@
 ****Q**: Can I use the server without launcher?**
 
 **A**: Absolutely, you will need to make sure the system **resolves the server domain to the server IP** instead of the official one:
-* Game before late 2023: `aoe-api.reliclink.com` with server version v1.7.3 or later (experimental).
+* Game before late 2023: `aoe-api.reliclink.com` with server version v1.7.2 or later (experimental).
 * Game after late 2023 (before april 2025 for AoE II): `aoe-api.worldsedgelink.com`.
-* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com` with server version v1.7.3 or later.
+* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com` with server version v1.7.2 or later.
 
 If you are unsure, you may map all just in case. Plus, `cdn.ageofempires.com` will need to be mapped if the server is down or in maintenance and the PC has internet.
 
