@@ -39,7 +39,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: In the launcher folder, `bin` subfolder run `config revert -g -a <game>` where game is either `age1`, `age2` or `age3`. If this does not work, try the previous answer.
 
-****Q**: After a match ends, I can no longer create a new lobby or there are issues, why is that?**
+****Q**: After a while (typically after a match ends), I can no longer create a new lobby or there are issues, why is that?**
 
 **A**: When a user wants to gain an achievement, the server will not allow it (to disallow cheating) and that will cause issues unrelated to the launcher or server programs. **You can use a configured custom launcher as shown [here](https://github.com/luskaner/ageLANServerLauncherCompanion/blob/main/README.md#configuration) to fix this issue**. If you use the official game launchers, the only solution is to restart the game (for the user with issues only). As a workaround, you may try not to gain achievements by, for example, allowing the use of 'cheats' in a lobby and every player using a harmless cheat at the start of the game as using cheats in-game will disable achievements altogether.
 
