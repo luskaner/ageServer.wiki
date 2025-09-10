@@ -2,7 +2,7 @@
 
 ****Q**: Can I play online?**
 
-**A**: A third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 8 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Windows and Linux support and being free so everyone can join.
+**A**: A third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** if not using Onlike-like Battle Server (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 8 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Windows and Linux support and being free so everyone can join.
 
 *Note 1: Support is not provided with these software.*
 
@@ -111,7 +111,7 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 ****Q**: Which other games could be supported in the future?**
 
-No other current World's Edge games support LAN match lobbies (or have been superseeded). *Age of Mythology: Retold* does indeed have a local Battle Server but no LAN lobbies support. *Age of Empires IV: Anniversary Edition* has neither. Original versions or previous remasters are out of scope.
+*Age of Mythology: Retold* support is being investigated since v1.9.0 added support for Online-like Battle Servers. *Age of Empires IV: Anniversary Edition* has no Battle Server binary shipped with it. Original versions or previous remasters are out of scope.
 
 # Windows
 
