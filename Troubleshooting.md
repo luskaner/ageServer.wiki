@@ -14,15 +14,15 @@
 
 ****Q**: Why I can't see my friend's lobby?**
 
-**A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not work, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*). Hidden or virtual network adapters might also cause problems.
+**A**: Make sure the lobby is set as public, then ensure the lobby host's firewall is not blocking incoming connections. If that does not work, make sure the lobby's filters match the lobby's configuration, have the same Data Mod installed (if any) and game version. Finally, make sure the network adapter you want to use it the top priority (*lowest non-zero metric in Windows*). Hidden or virtual network adapters might also cause problems. Using an Online-like Battle Server could be a solution.
 
-****Q**: Why I cannot join another lobby but can host my own?**
+****Q**: Why I cannot join another lobby but can host my own? (LAN Battle Server)**
 
 **A**: Ensure the lobby host's firewall is not blocking incoming connections and the host. The hidden or virtual network adapters might also cause problems.
 
 ****Q**: I receive an error shortly after hosting (or connecting to) a match, why is that?**
 
-**A**: Update your game. Also, ensure the firewall is not blocking the connections. The host hidden or virtual network adapters might also cause problems.
+**A**: Update your game. Also, ensure the firewall is not blocking the connections. The host hidden or virtual network adapters might also cause problems. Using an Online-like Battle Server could be a solution.
 
 ****Q**: Every time I start the launcher I get an error, what can I do?**
 
@@ -77,7 +77,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
 
-**A**: Make sure you are creating the lobby while inside the "LAN" section (button) you access directly through the main menu.
+**A**: Make sure you are creating the lobby while inside the "LAN" section (button) you access directly through the main menu if you aren't using Online-like Battle Servers.
 
 ****Q**: Why is the main menu button "LAN" greyed out?**
 
@@ -87,7 +87,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
 
-**A**: Make sure you are selecting the "Use Local LAN server" option when creating the lobby.
+**A**: Make sure you are selecting the "Use Local LAN server" option when creating the lobby if you aren't using Online-like Battle Servers.
 
 ****Q**: I don't have the option to select "Use Local LAN server" in the server dropdown when trying to host a lobby, how do I fix it?**
 
@@ -97,7 +97,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 3. Disable/De-prioritize other windows adapters (including hidden ones and virtual adapters) making sure your main LAN adapter priority is at the top when you run `ipconfig`. Look on the internet on how to do it.
 4. On the launcher config, set `CanBroadcastBattleServer` to `false`.
 
-If nothing else works, you will need to host the lobby with another PC.
+If nothing else works, you will need to host the lobby with another PC or use Online-like Battle Servers.
 
 ****Q**: When creating a lobby the option is greyed out and there is a loading spinner, how do I fix it?**
 
@@ -111,4 +111,4 @@ If nothing else works, you will need to host the lobby with another PC.
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
 
-**A**: Make sure you are selecting the "LAN" option before creating the lobby.
+**A**: Make sure you are selecting the "LAN" option before creating the lobby if you aren't using Online-like Battle Servers.
