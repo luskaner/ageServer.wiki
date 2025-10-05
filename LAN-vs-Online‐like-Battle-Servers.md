@@ -1,0 +1,23 @@
+# LAN vs Online-like Battle Servers
+
+The Battle Servers handle the logic of the matches themselves (and part of the lobby logic) including observing. They
+are included in each
+game installation. Battle Servers are independent of the main server and can hosted anywhere, including the same machine
+as long as the server is configured properly.
+
+## Should I use `LAN` or `Online-like` Battle Server?
+
+| Feature               | LAN                                              | Online-like                                       |
+|-----------------------|--------------------------------------------------|---------------------------------------------------|
+| Execution             | $\color{Green}{\textsf{Automatic (game)}}$       | $\color{Yellow}{\textsf{Manual (Host)}}$          |
+| Discovery             | $\color{Green}{\textsf{Automatic (game)}}$       | $\color{Yellow}{\textsf{Manual (Server)}}$        |
+| Battle Server limit   | $\color{Yellow}{\textsf{1 per game}}$            | $\color{Green}{\textsf{None}}$                    |
+| Latency               | $\color{Green}{\textsf{1-10ms}}$                 | $\color{Yellow}{\textsf{10-20ms}}$                |
+| Observing             | $\color{Orange}{\textsf{Player observing only}}$ | $\color{Green}{\textsf{Full support}}$            | |
+| Configurable          | $\color{Red}{\textsf{No}}$                       | $\color{Green}{\textsf{Yes, like ports..., etc}}$ |
+| Can only host in self | $\color{Yellow}{\textsf{Yes}}$                   | $\color{Green}{\textsf{No}}$                      |
+
+The LAN Battle Server is the easiest to use, but it has limitations. The Online-like Battle Server is more complex to
+use, but it has more features and is more flexible.
+
+*TL;DR: Use the LAN Battle Server unless you are having issues or need to use proper observing.*
