@@ -36,7 +36,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the launcher modify any game files?**
 
-**A**: No.
+**A**: Yes (unless for AoE I: DE), it will temporarily add the server certificate to the `cacert.pem` file.
 
 ****Q**: Can using the launcher/server get me banned?**
 
