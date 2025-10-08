@@ -54,7 +54,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
   * [Config](https://github.com/luskaner/ageLANServer/tree/main/launcher-config).
   * [Config-Admin](https://github.com/luskaner/ageLANServer/tree/main/launcher-config-admin).
   * [Config-Admin-Agent](https://github.com/luskaner/ageLANServer/tree/main/launcher-config-admin-agent).
-* [Battle-Server-Manager](https://github.com/luskaner/ageLANServer/tree/main/battle-server-manager):
+* [Battle-Server-Manager](https://github.com/luskaner/ageLANServer/tree/main/battle-server-manager).
 * [Server](https://github.com/luskaner/ageLANServer/tree/main/server):
   * [GenCert](https://github.com/luskaner/ageLANServer/tree/main/server-genCert).
 
