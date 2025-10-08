@@ -13,21 +13,22 @@
 **A**: Absolutely, you will need to make sure the system **resolves the server domain to the server IP** instead of the official one:
 * Game before late 2023: `aoe-api.reliclink.com` with server version v1.7.2 or later (experimental).
 * Game after late 2023 (before april 2025 for AoE II): `aoe-api.worldsedgelink.com`.
-* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com` with server version v1.7.2 or later.
+* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear.
+* AoM: `athens-live-api.worldsedgelink.com` [~2024] or `andromeda-live-release-api1.worldsedgelink.com`... [~2025] (the number increases as with AoE II), "C15F9.playfabapi.com", "api.ageofempires.com".
 
 If you are unsure, you may map all just in case. Plus, `cdn.ageofempires.com` will need to be mapped if the server is down or in maintenance and the PC has internet.
 
-Also, you must **trust the server certificate** (as stored in `resources/certificates/cert.pem`). 
+Also, you must **trust the server certificate** (as stored in `resources/certificates/cacert.pem` for AoM and the one store in `resources/certificates/selfsigned_cert.pem`) for the rest of the games. 
 
 *Note: If using a compatible custom Steam launcher, you may use [this](https://github.com/luskaner/ageLANServerLauncherCompanion#age-fake-host).*
 
 ****Q**: Does the server communicates with the internet?**
 
-**A**: No.
+**A**: Only if you support AoM and it will act as proxy for api.ageofempires.com and will also do a DNS query for it.
 
 ****Q**: Does the launcher communicates with the internet?**
 
-**A**: The only outbound connections is to check for possible hosts mappings. *cdn.ageofempires.com* is checked to verify if the official server is on maintenance as it will make the game refuse to connect to the local server (*the launcher will work regardless if there is no internet at all*). It will also try to connect to *aoe-api.reliclink.com*, *aoe-api.worldsedgelink.com* and *pb-live-release1-api.worldsedgelink.com* to verify it's the LAN server, so could theoretically, in case of an issue, connect to internet.
+**A**: The only outbound connections is to check for possible hosts mappings. It will check the domains explained in "Can I use the server without launcher?"
 
 ****Q**: Does the server store any data?**
 
@@ -45,7 +46,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 **A**: There are no viruses, some antivirus can falsely detect some binaries as virus. Being programmed in Go, some antivirus detect it as malware. Also, the launcher binaries are more likely to be detected due to modifying the host file and the certificate store. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
-****Q**: What do all the binaries in server/launcher archives do?**
+****Q**: What do all the binaries in server/launcher/battle-server-launcher archives do?**
 
 **A**: Look for the respective README.md files:
 * [Launcher](https://github.com/luskaner/ageLANServer/tree/main/launcher):
@@ -53,6 +54,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
   * [Config](https://github.com/luskaner/ageLANServer/tree/main/launcher-config).
   * [Config-Admin](https://github.com/luskaner/ageLANServer/tree/main/launcher-config-admin).
   * [Config-Admin-Agent](https://github.com/luskaner/ageLANServer/tree/main/launcher-config-admin-agent).
+* [Battle-Server-Manager](https://github.com/luskaner/ageLANServer/tree/main/battle-server-manager):
 * [Server](https://github.com/luskaner/ageLANServer/tree/main/server):
   * [GenCert](https://github.com/luskaner/ageLANServer/tree/main/server-genCert).
 
@@ -74,7 +76,8 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 | v1.2.X - v1.4.X  | v1.2.X - v1.4.X        | -                                                                            |
 | v1.5.X - v1.7.1  | v1.2.X - v1.4.X        | Requires server `[Announcement].Broadcast` set to true and `Games` include `age2`.  |
 | v1.5.X - v1.7.1  | v1.5.X - v1.7.1        | -                                                                            |
-| v1.7.2 or higher | v1.7.2 or higher       | -                                                                            |
+| v1.7.2 - v1.9.0 | v1.7.2 - v1.9.0      | -                                                                            |
+| v1.10.X or higher | v1.10.X or higher       | -                                                                            |
 
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
@@ -90,15 +93,12 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 * Launcher: 
   * TCP 443 (Unicast, Outbound): 
     * `ServerHost` (Configurable) - `ServerHost` is auto if launcher started the server, otherwise `[Server].Host` set.
-    * `aoe-api.reliclink.com`, `aoe-api.worldsedgelink.com`, and `pb-live-release1-api.worldsedgelink.com` (IPv4, IPv6): to test if the host mapping is successful. *It should be the same as the previous*.
-    * `cdn.ageofempires.com` (IPv4, IPv6): to test if online server is on maintenance as it would make the game not want to connect to our LAN server.
+    * *hosts explained in 'Can I use the server without launcher?'* (IPv4, IPv6): to test if the host mapping is successful. 
   * UDP: 31978 (Broadcast, Inbound, Configurable) - *only if `[Server].AnnouncePorts` is not empty; all interfaces*.
   * UDP: 31978 (Multicast, Inbound, Configurable) - *only if `[Server].AnnounceMulticastGroups` is not empty; all interfaces*.
   * UDP: 9999 (AoE II-III) / 8888 (AoE I), (Broadcast, Fixed port) - *only if `[Config].CanBroadcastBattleServer` resolves to `true`*:
     * (Inbound, IPv4, IPv6) - *most priority interface.*
     * (Outbound) - *all except the most priority interface.*
-
-*Note: only  `aoe-api.reliclink.com`, `aoe-api.worldsedgelink.com`, and `pb-live-release1-api.worldsedgelink.com` (resolved to `ServerHost`) 443 on TCP is mandatory.*
 
 *Note 2: Unless otherwise stated, all is just `IPv4`*.
 
@@ -108,10 +108,11 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 * AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
 * AoE II: DE: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. You need `1.7.2` (or higher) for versions at or after update 141935.
+* AoM: RT: Any version is supported but but stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. 
 
 ****Q**: Which other games could be supported in the future?**
 
-*Age of Mythology: Retold* support is being investigated since v1.9.0 added support for Online-like Battle Servers. *Age of Empires IV: Anniversary Edition* has no Battle Server binary shipped with it. Original versions or previous remasters are out of scope.
+*Age of Empires IV: Anniversary Edition* might be supported in the future but has no Battle Server binary shipped with it so investigation of using AoE II: DE one is under way. Original versions or previous remasters are out of scope.
 
 # Windows
 
