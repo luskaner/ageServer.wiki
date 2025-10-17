@@ -8,7 +8,7 @@
 
 **A**: If `server` is ran for the first time, the required server certificate will be missing. You may simply generate it by running `genCert` in `bin` directory.
 
-****Q**: I cannot detect the server, how do I fix it?**
+****Q**: I cannot detect the server in LAN, how do I fix it?**
 
 **A**: Ensure the firewall is not preventing the communication (*see [QA](https://github.com/luskaner/ageLANServer/wiki/Questions-and-Answers-(QA)) for the specific ports and protocols*). Try setting in the server `[Announcement].Multicast` to `false`. If that does not work, use a direct connection setting the launcher config `[Server].Host` to the host name (or IPv4).
 
@@ -22,7 +22,7 @@
 
 ****Q**: I receive an error shortly after hosting (or connecting to) a match, why is that?**
 
-**A**: Update your game. Also, ensure the firewall is not blocking the connections. The host hidden or virtual network adapters might also cause problems. Using an Online-like Battle Server could be a solution.
+**A**: Update your game. Also, ensure the firewall is not blocking the connections. The host hidden or virtual network adapters might also cause problems. Using an Online-like Battle Server could be a workaround that.
 
 ****Q**: Every time I start the launcher I get an error, what can I do?**
 
