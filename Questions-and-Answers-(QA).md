@@ -32,15 +32,15 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the server store any data?**
 
-**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the basic request logs (can be disabled).
+**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the request logs (disabled by default).
 
 ****Q**: Does the launcher modify any game files?**
 
-**A**: Yes (unless for AoE I: DE), it will temporarily add the server certificate to the `cacert.pem` file.
+**A**: Yes (for all except AoE I: DE), it will temporarily add the server certificate to the `cacert.pem` file.
 
 ****Q**: Can using the launcher/server get me banned?**
 
-**A**: If using the original binaries according to our ToU, it should'nt, but there are no guarantees.
+**A**: If using the original binaries according to our ToU, it shouldn't, but there are no guarantees.
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
@@ -60,7 +60,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: What do you mean with a "custom launcher"?**
 
-**A**: A Steam emulator like [Goldberg](https://gitlab.com/Mr_Goldberg/goldberg_emulator) that enables you to play without having connectivity to the Steam server. This will not be sufficient to play without internet as the game has additional checks in place. Check my other [project](https://github.com/luskaner/ageLANServerLauncherCompanion) for more info and a solution.
+**A**: A Steam emulator like [Goldberg](https://github.com/Detanup01/gbe_fork) that enables you to play without having connectivity to the Steam server. This will not be sufficient to play without internet as the game has additional checks in place. Check my other [project](https://github.com/luskaner/ageLANServerLauncherCompanion) for more info and a solution.
 
 ****Q**: Can you provide the so-called "custom launcher" to run the game without requiring the internet?**
 
@@ -108,8 +108,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 As of v1.7.2, experimental (older than late 2023) support for all versions is added, however:
 
 * AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
-* AoE II: DE: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. You need `1.7.2` (or higher) for versions at or after update 141935.
-* AoM: RT: Any version is supported but stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.  You need `1.10.3` (or higher) for versions at or after update 18.52475.
+* AoE II: DE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
 
 ****Q**: Which other games could be supported in the future?**
 
