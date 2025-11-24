@@ -112,7 +112,11 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 ****Q**: Which other games could be supported in the future?**
 
-*Age of Empires IV: Anniversary Edition* might be supported in the future but has no Battle Server binary shipped with it so investigation of using AoE II: DE one is under way. Original versions or previous remasters are out of scope.
+*Age of Empires IV: Anniversary Edition* will be supported in the future. Original versions or previous remasters are out of scope.
+
+****Q**: Why is there no console version of the launcher?**
+
+**A**: The consoles are a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the host(s) to the LAN server (which could be worked around by using a local and custom DNS server), and installing a certificate which is not possible at all.
 
 # Windows
 
@@ -133,11 +137,3 @@ While not supported officially by either this software, the games themselves, no
 ****Q**: Why is there no launcher?**
 
 **A**: Steam Proton (windows compatibility layer) which is needed to run *Age* games is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that (neither Go compiler). However, it could be made possible to run the game through Wine or any software based off it like CrossOver, Porting Kit... etc. *Contributions are welcome ;)*.
-
-# Age of Empires II: Definitive Edition
-
-## Other
-
-****Q**: Why is there no console version of the launcher?**
-
-**A**: The consoles are a locked down system which does not allow any of system/folder configurations changes required by the launcher. The minimum being resolving the host(s) to the LAN server (which could be worked around by using a local and custom DNS server), and installing a certificate which is not possible at all.
