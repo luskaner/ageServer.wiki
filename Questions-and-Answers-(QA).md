@@ -77,7 +77,8 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 | v1.5.X - v1.7.1  | v1.2.X - v1.4.X        | Requires server `[Announcement].Broadcast` set to true and `Games` include `age2`.  |
 | v1.5.X - v1.7.1  | v1.5.X - v1.7.1        | -                                                                            |
 | v1.7.2 - v1.9.0 | v1.7.2 - v1.9.0      | -                                                                            |
-| v1.10.X or higher | v1.10.X or higher       | -                                                                            |
+| v1.10.X| v1.10.X | -                                                                            |
+| v1.11.X or higher | v1.11.X or higher       | -                                                                            |
 
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
@@ -108,7 +109,7 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 * AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
 * AoE II: DE: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. You need `1.7.2` (or higher) for versions at or after update 141935.
-* AoM: RT: Any version is supported but but stay 1 (or 2) versions behind for best compatibility, specially around DLC releases. 
+* AoM: RT: Any version is supported but stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.  You need `1.10.3` (or higher) for versions at or after update 18.52475.
 
 ****Q**: Which other games could be supported in the future?**
 
@@ -124,7 +125,7 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 **A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
 
-****Q**: Can I run the software in Windows 7/Windows 8 (both 64-bit)?**
+****Q**: Can I run the software in Windows 7/Windows 8.X (both 64-bit)?**
 
 While not supported officially by either this software, the games themselves, nor the Steam/Windows Store clients, you can probably make it run. You can try the following:
 
