@@ -2,7 +2,7 @@
 
 ****Q**: Can I play online?**
 
-**A**: You need to use an Online-like Battle Server. Alternatively, a third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 12 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Windows and Linux support and being free so everyone can join.
+**A**: You need to use an Online-like Battle Server. Alternatively, using a LAN Battle Server, a third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 12 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Windows and Linux support and being free so everyone can join.
 
 *Note 1: Support is not provided with these software.*
 
@@ -14,9 +14,10 @@
 * Game before late 2023: `aoe-api.reliclink.com` with server version v1.7.2 or later (experimental).
 * Game after late 2023 (before april 2025 for AoE II): `aoe-api.worldsedgelink.com`.
 * AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear.
+* AoE III: "api.ageofempires.com" (apart from the base domain).
 * AoM: `athens-live-api.worldsedgelink.com` [~2024] or `andromeda-live-release-api1.worldsedgelink.com`... [~2025] (the number increases as with AoE II), "C15F9.playfabapi.com", "api.ageofempires.com".
 
-If you are unsure, you may map all just in case. Plus, `cdn.ageofempires.com` will need to be mapped if the server is down or in maintenance and the PC has internet.
+If you are unsure, you may map all just in case. Plus, `cdn.ageofempires.com` will need to be mapped if the server is down or in maintenance and the client's PC has internet.
 
 Also, you must **trust the server certificate** (as stored in `resources/certificates/cacert.pem` for AoM and the one store in `resources/certificates/selfsigned_cert.pem`) for the rest of the games. 
 
@@ -24,11 +25,11 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the server communicates with the internet?**
 
-**A**: Only if you support AoM and it will act as proxy for api.ageofempires.com and will also do a DNS query for it.
+**A**: Yes, it will act as proxy for api.ageofempires.com and cdn.ageofempires.com and will also do a DNS query for it. Nonetheless, the server will work without internet.
 
 ****Q**: Does the launcher communicates with the internet?**
 
-**A**: The only outbound connections is to check for possible hosts mappings. It will check the domains explained in "Can I use the server without launcher?"
+**A**: The only outbound connections is to check for possible hosts mappings. It will work without internet, too. It will check the domains explained in "Can I use the server without launcher?"
 
 ****Q**: Does the server store any data?**
 
@@ -40,7 +41,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Can using the launcher/server get me banned?**
 
-**A**: If using the original binaries according to our ToU, it shouldn't, but there are no guarantees.
+**A**: If using different separate user profiles (not shared with the official server) and the original binaries according to our ToU, it shouldn't, but there are no guarantees.
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
@@ -89,14 +90,14 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 **A**:
 * Server: 
   * TCP: 443 (Inbound, Fixed) - interfaces depending on the `Hosts` set in the config.
-  * UDP: 31978 (Broadcast, Outbound, Configurable) - if `[Announcement].Broadcast` is true; *same interfaces as the previous.*
-  * UDP: 31978 (Multicast, Outbound, Configurable) - if `[Announcement].Multicast` is true; *same interfaces as the previous.*
+  * UDP: 31978 (Inbound, Configurable) - if `[Announcement].Enabled` is true; *same interfaces as the previous.*
+  * UDP: 31978 (Multicast, Inbound, Configurable) - if `[Announcement].Enabled` and `[Announcement].Multicast` are true; *same interfaces as the previous.*
 * Launcher: 
   * TCP 443 (Unicast, Outbound): 
     * `ServerHost` (Configurable) - `ServerHost` is auto if launcher started the server, otherwise `[Server].Host` set.
     * *hosts explained in 'Can I use the server without launcher?'* (IPv4, IPv6): to test if the host mapping is successful. 
-  * UDP: 31978 (Broadcast, Inbound, Configurable) - *only if `[Server].AnnouncePorts` is not empty; all interfaces*.
-  * UDP: 31978 (Multicast, Inbound, Configurable) - *only if `[Server].AnnounceMulticastGroups` is not empty; all interfaces*.
+  * UDP: 31978 (Broadcast, Outbound, Configurable) - *only if `[Server].AnnouncePorts` is not empty; all interfaces*.
+  * UDP: 31978 (Multicast, Outbound, Configurable) - *only if `[Server].AnnounceMulticastGroups` is not empty; all interfaces*.
   * UDP: 9999 (AoE II-III) / 8888 (AoE I), (Broadcast, Fixed port) - *only if `[Config].CanBroadcastBattleServer` resolves to `true`*:
     * (Inbound, IPv4, IPv6) - *most priority interface.*
     * (Outbound) - *all except the most priority interface.*
