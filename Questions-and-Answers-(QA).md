@@ -45,7 +45,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: My antivirus detect some of the executables as virus, why?**
 
-**A**: There are no viruses, some antivirus can falsely detect some binaries as virus. Being programmed in Go, some antivirus detect it as malware. Also, the launcher binaries are more likely to be detected due to modifying the host file and the certificate store. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
+**A**: There are no viruses, some antivirus can falsely detect some binaries as virus, specially those antivirus with careless use of AI. Being programmed in Go, some antivirus detect it as malware. Also, the launcher binaries are more likely to be detected due to modifying the host file and the certificate store. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (~90%-95%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
 ****Q**: What do all the binaries in server/launcher/battle-server-launcher archives do?**
 
@@ -89,7 +89,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 **A**:
 * Server: 
-  * TCP: 443 (Inbound, Fixed) - interfaces depending on the `Hosts` set in the config.
+  * TCP: 443 (Inbound, Fixed) - interfaces depending on the `Games.<game>.Hosts` set in the config.
   * UDP: 31978 (Inbound, Configurable) - if `[Announcement].Enabled` is true; *same interfaces as the previous.*
   * UDP: 31978 (Multicast, Inbound, Configurable) - if `[Announcement].Enabled` and `[Announcement].Multicast` are true; *same interfaces as the previous.*
 * Launcher: 
