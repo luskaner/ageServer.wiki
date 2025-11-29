@@ -125,12 +125,12 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 **A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
 
-****Q**: Can I run the software in Windows 7/Windows 8.X (both 64-bit)?**
+****Q**: Can I run the software in Windows 7/Windows 8.X?**
 
 While not supported officially by either this software, the games themselves, nor the Steam/Windows Store clients, you can probably make it run. You can try the following:
 
 * Get a proper (often old version) Steam version of the game and use a Steam emulator or similar Steam-less solution.
-* Use `v1.7.2` or higher version of the my software. In order to run my software, see the next point or, alternatively, you may need to [build it](https://github.com/thongtech/go-legacy-win7) or [patch it](https://github.com/stunndard/golangwin7patch), for the patcher, you might need to use `v1.6.8` of my software. 
+* In order to run my software, see the next point or, alternatively, you may need to [build it](https://github.com/thongtech/go-legacy-win7) or [patch it](https://github.com/stunndard/golangwin7patch), for the patcher. 
 * Use [VxKex](https://github.com/i486/VxKex).
 
 # macOS
