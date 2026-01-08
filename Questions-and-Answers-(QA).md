@@ -125,14 +125,6 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 **A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
 
-****Q**: Can I run the software in Windows 7/Windows 8.X?**
-
-While not supported officially by either this software, the games themselves, nor the Steam/Windows Store clients, you can probably make it run. You can try the following:
-
-* Get a proper (often old version) Steam version of the game and use a Steam emulator or similar Steam-less solution.
-  * The community provides some files to add/update in the game to make it compatible.
-* In order to run my software, use [VxKex](https://github.com/i486/VxKex) for Windows 7 and [VxKex-NEXT](https://github.com/YuZhouRen86/VxKex-NEXT) for WIndows 8.X or, alternatively, if you are a developer, you may need to [re-build it](https://github.com/thongtech/go-legacy-win7).
-
 # macOS
 
 ****Q**: Why is there no launcher?**
