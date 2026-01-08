@@ -37,7 +37,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: After running the launcher I can't no longer access the official server, what can I do?**
 
-**A**: In the launcher folder, `bin` subfolder run `config revert -g -a <game>` where game is either `age1`, `age2` or `age3`. If this does not work, try the previous answer.
+**A**: In the launcher folder, `bin` subfolder run `config revert -g -a <game>` where game is either `age1`, `age2`, `age3` or `athens`. If this does not work, try the previous answer.
 
 ****Q**: Creating/Joining matches is very slow or after a while (typically after a match ends), I can no longer create a new lobby or there are issues, why is that?**
 
@@ -49,7 +49,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: Launcher exits with the error `Failed to backup` `metadata` or `profiles`, how do I fix it?**
 
-**A**: Disable temporarily backing up the metadata/profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata`/`IsolateProfiles` to `false`. Also if you have enabled the Ransom protection in Windows Defender please add `%USERPROFILE%\Games` as a folder exception. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it otherwise. 
+**A**: Disable temporarily backing up the metadata/profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata`/`IsolateProfiles` to `"false"`. Also if you have enabled the Ransom protection in Windows Defender please add `%USERPROFILE%\Games` as a folder exception. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it otherwise. 
 
 ****Q**: Can I run multiple instances of the same game on the same PC?**
 
