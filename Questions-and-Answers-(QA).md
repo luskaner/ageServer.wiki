@@ -33,7 +33,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the server store any data?**
 
-**A**: No, the server is completely stateless regarding its operations (all is saved in the working memory), nothing is stored on disk about the user, except for the request logs (disabled by default).
+**A**: Yes, persistent user data is saved in `resources/userData` per game. Also, advance debug/request logs (disabled by default).
 
 ****Q**: Does the launcher modify any game files?**
 
