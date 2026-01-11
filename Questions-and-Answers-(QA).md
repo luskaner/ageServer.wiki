@@ -113,7 +113,7 @@ As of v1.7.2, experimental (older than late 2023) support for all versions is ad
 
 ****Q**: Which other games could be supported in the future?**
 
-*Age of Empires IV: Anniversary Edition* will be supported in the future. Original versions or previous remasters are out of scope.
+*Age of Empires IV: Anniversary Edition* will be supported in the near future. Original versions or previous remasters are out of scope.
 
 ****Q**: Why is there no console version of the launcher?**
 
