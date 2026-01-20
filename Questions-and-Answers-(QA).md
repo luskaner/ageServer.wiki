@@ -106,14 +106,14 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which versions of the games are supported?**
 
-As of v1.7.2, experimental (older than late 2023) support for all versions is added, however:
-
 * AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
 * AoE II: DE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
 
+*Note: There is experimental support for game versions older than 2024.*
+
 ****Q**: Which other games could be supported in the future?**
 
-*Age of Empires IV: Anniversary Edition* will be supported in the near future. Original versions or previous remasters are out of scope.
+*Age of Empires IV: Anniversary Edition* will be supported in v1.13. Original versions or previous remasters are out of scope.
 
 ****Q**: Why is there no console version of the launcher?**
 
