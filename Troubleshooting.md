@@ -49,7 +49,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: Launcher exits with the error `Failed to backup` `metadata` or `profiles`, how do I fix it?**
 
-**A**: Disable temporarily backing up the metadata/profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata`/`IsolateProfiles` to `"false"`. Also if you have enabled the Ransom protection in Windows Defender please add `%USERPROFILE%\Games` as a folder exception. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it otherwise. 
+**A**: Disable temporarily backing up the metadata/profiles by opening `launcher\resources\config.toml` with Notepad and setting `IsolateMetadata`/`IsolateProfiles` to `"false"`. Also if you have enabled the Ransom protection in Windows Defender please add `%USERPROFILE%\Games` as a folder exception. In the case of `profiles` make sure any Cloud sync (like the Steam/Xbox one or something line Onedrive) is disabled. Please [create an issue](https://github.com/luskaner/ageLANServer/issues/new/choose) to address it otherwise. 
 
 ****Q**: Can I run multiple instances of the same game on the same PC?**
 
@@ -71,7 +71,7 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 ****Q**: I'm using the *arm64* version of the launcher but I cannot play, why?**
 
-**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. Steam is working on it already. I'm providing an *arm64* variant just in anticipation for this compatibility to happen. So, in the mean time, you might have some luck tinkering with Wine 10+ and the CPU emulation that Valve is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
+**A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. You need a translation layer like what's Steam is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
 
 # Age of Empires: Definitive Edition
 
