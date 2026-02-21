@@ -15,17 +15,18 @@
 * Game after late 2023 (before april 2025 for AoE II): `aoe-api.worldsedgelink.com`.
 * AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear.
 * AoE III: "api.ageofempires.com" (apart from the base domain).
+* AoE IV: `dr-activerelease1-api.worldsedgelink.com`... (the number increases as with AoE II), "ED603.playfabapi.com", "api.ageofempires.com".
 * AoM: `athens-live-api.worldsedgelink.com` [~2024] or `andromeda-live-release-api1.worldsedgelink.com`... [~2025] (the number increases as with AoE II), "C15F9.playfabapi.com", "api.ageofempires.com".
 
 If you are unsure, you may map all just in case. Plus, `cdn.ageofempires.com` will need to be mapped if the server is down or in maintenance and the client's PC has internet.
 
-Also, you must **trust the server certificate** (as stored in `resources/certificates/cacert.pem` for AoM and the one store in `resources/certificates/selfsigned_cert.pem`) for the rest of the games. 
+Also, you must **trust the server certificate** (as stored in `resources/certificates/cacert.pem` for AoE IV/AoM and the one store in `resources/certificates/selfsigned_cert.pem` for the rest of the games). 
 
 *Note: If using a compatible custom Steam launcher, you may use [this](https://github.com/luskaner/ageLANServerLauncherCompanion#age-fake-host).*
 
 ****Q**: Does the server communicates with the internet?**
 
-**A**: Yes, it will act as proxy for api.ageofempires.com and cdn.ageofempires.com and will also do a DNS query for it. Nonetheless, the server will work without internet.
+**A**: Yes, it will act as proxy for api.ageofempires.com and cdn.ageofempires.com and will also do a DNS query for it. Nonetheless, the server will work without internet. When setting the server's authentication to other than 'disabled' it will authenticate with the official servers.
 
 ****Q**: Does the launcher communicates with the internet?**
 
@@ -33,11 +34,11 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the server store any data?**
 
-**A**: Yes, persistent user data is saved in `resources/userData` per game. Also, advance debug/request logs (disabled by default).
+**A**: Yes, persistent user data is saved in `resources/userData` per game. Also, advanced debug/request logs (disabled by default).
 
 ****Q**: Does the launcher modify any game files?**
 
-**A**: Yes (for all except AoE I: DE), it will temporarily add the server certificate to the `cacert.pem` file.
+**A**: Yes (for all except AoE I: DE and AoE IV: AE), it will temporarily add the server certificate to the `cacert.pem` file.
 
 ****Q**: Can using the launcher/server get me banned?**
 
@@ -79,7 +80,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 | v1.5.X - v1.7.1  | v1.5.X - v1.7.1        | -                                                                            |
 | v1.7.2 - v1.9.0 | v1.7.2 - v1.9.0      | -                                                                            |
 | v1.10.X| v1.10.X | -                                                                            |
-| v1.11.X or higher | v1.11.X or higher       | -                                                                            |
+| v1.11.X or higher | v1.11.X or higher       | Except: v1.13.X or higher with AoE IV enabled                                                                            |
 
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
@@ -89,6 +90,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 **A**:
 * Server: 
+  * TCP: 443 (Outbound, Fixed) - when setting the authentication to other than 'disabled' it will communicate with the official servers
   * TCP: 443 (Inbound, Fixed) - interfaces depending on the `Games.<game>.Hosts` set in the config.
   * UDP: 31978 (Inbound, Configurable) - if `[Announcement].Enabled` is true; *same interfaces as the previous.*
   * UDP: 31978 (Multicast, Inbound, Configurable) - if `[Announcement].Enabled` and `[Announcement].Multicast` are true; *same interfaces as the previous.*
@@ -107,13 +109,13 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 ****Q**: Which versions of the games are supported?**
 
 * AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
-* AoE II: DE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
+* AoE II: DE / AoE IV: AE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
 
 *Note: There is experimental support for game versions older than 2024.*
 
 ****Q**: Which other games could be supported in the future?**
 
-*Age of Empires IV: Anniversary Edition* will be supported in v1.13. Original versions or previous remasters are out of scope.
+**A**: None as original versions or previous remasters are out of scope.
 
 ****Q**: Why is there no console version of the launcher?**
 
