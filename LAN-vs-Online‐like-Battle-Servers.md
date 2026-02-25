@@ -1,3 +1,7 @@
+# Compatibility
+
+Age of Empires: Definitive Edition, Age of Empires II: Definitive Edition and Age of Empires: Definitive Edition are the only games that support LAN Battle Servers, but all support Online-like ones.
+
 # LAN vs Online-like Battle Servers
 
 The Battle Servers handle the logic of the matches themselves (and part of the lobby logic) including observing. They
