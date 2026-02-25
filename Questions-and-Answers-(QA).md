@@ -2,7 +2,7 @@
 
 ****Q**: Can I play online?**
 
-**A**: You need to use an Online-like Battle Server. Alternatively, using a LAN Battle Server, a third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 12 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Windows and Linux support and being free so everyone can join.
+**A**: You need to use an Online-like Battle Server. Alternatively, using a LAN Battle Server (if the game supports it), a third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 12 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be Windows and Linux support and being free so everyone can join.
 
 *Note 1: Support is not provided with these software.*
 
