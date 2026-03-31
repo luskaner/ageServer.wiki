@@ -69,6 +69,10 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: If you run `server` through the file explorer, it will run in the background without a window. If you want to see the output either run `server-....sh` or run `server` through a terminal.
 
+****Q**: I cannot create a new LAN lobby, what is wrong?**
+
+**A**: Some distros, like Ubuntu, maps by default the hostname to a loopback address like `127.0.1.1` in `/etc/hosts` this makes the game client not be able to discover its own LAN server, either change that to your LAN IP or remove the entry altogether.
+
 ****Q**: I'm using the *arm64* version of the launcher but I cannot play, why?**
 
 **A**: Since the game is actually *x86-64*, a compatibility layer is needed to run on *arm64* machines. You need a translation layer like what's Steam is trying to use, [FEX](https://github.com/FEX-Emu/FEX), or [Box64](https://github.com/ptitSeb/box64) as an alternative.
