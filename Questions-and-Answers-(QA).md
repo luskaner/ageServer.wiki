@@ -81,7 +81,8 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 | v1.5.X - v1.7.1  | v1.5.X - v1.7.1        | -                                                                            |
 | v1.7.2 - v1.9.0 | v1.7.2 - v1.9.0      | -                                                                            |
 | v1.10.X| v1.10.X | -                                                                            |
-| v1.11.X or higher | v1.11.X or higher       | Except: v1.13.X or higher with AoE IV enabled                                                                            | v1.13.X or higher | v1.13.X or higher
+| v1.11.X or higher | v1.11.X or higher       | Except: v1.13.X or higher with AoE IV enabled    |
+| v1.13.X or higher | v1.13.X or higher | - |
 
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
