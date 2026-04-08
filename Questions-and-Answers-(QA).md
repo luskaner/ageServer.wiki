@@ -15,7 +15,8 @@
 * Game after late 2023 (before april 2025 for AoE II): `aoe-api.worldsedgelink.com`.
 * AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear.
 * AoE III: "api.ageofempires.com" (apart from the base domain).
-* AoE IV: `dr-activerelease1-api.worldsedgelink.com`... (the number increases as with AoE II), "ED603.playfabapi.com", "api.ageofempires.com".
+* AoE IV (old): `aoeliverelease1-api.worldsedgelink.com` and aoeliverelease2-api.worldsedgelink.com.
+* AoE IV (current): `dr-activerelease1-api.worldsedgelink.com`... (the number increases as with AoE II), "ED603.playfabapi.com", "api-dr.ageofempires.com".
 * AoM: `athens-live-api.worldsedgelink.com` [~2024] or `andromeda-live-release-api1.worldsedgelink.com`... [~2025] (the number increases as with AoE II), "C15F9.playfabapi.com", "api.ageofempires.com".
 
 If you are unsure, you may map all just in case. Plus, `cdn.ageofempires.com` will need to be mapped if the server is down or in maintenance and the client's PC has internet.
@@ -80,7 +81,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 | v1.5.X - v1.7.1  | v1.5.X - v1.7.1        | -                                                                            |
 | v1.7.2 - v1.9.0 | v1.7.2 - v1.9.0      | -                                                                            |
 | v1.10.X| v1.10.X | -                                                                            |
-| v1.11.X or higher | v1.11.X or higher       | Except: v1.13.X or higher with AoE IV enabled                                                                            |
+| v1.11.X or higher | v1.11.X or higher       | Except: v1.13.X or higher with AoE IV enabled                                                                            | v1.13.X or higher | v1.13.X or higher
 
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
