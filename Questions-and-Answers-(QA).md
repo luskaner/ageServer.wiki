@@ -111,13 +111,14 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 ****Q**: Which versions of the games are supported?**
 
 * AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
-* AoE II: DE / AoE IV: AE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
+* AoE II: DE: Stay on the last version for best compatbility (or at most, 1 version behind). Using older versions may require also the use of an older server version (specifically, it's data).
+* AoE IV: AE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
 
 *Note: There is experimental support for game versions older than 2024.*
 
 ****Q**: Which other games could be supported in the future?**
 
-**A**: None as original versions or previous remasters are out of scope.
+**A**: None, as original versions or previous remasters are out of scope.
 
 ****Q**: Why is there no console version of the launcher?**
 
@@ -133,4 +134,4 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Why is there no launcher?**
 
-**A**: Steam Proton (windows compatibility layer) which is needed to run *Age* games is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that (neither Go compiler). However, it could be made possible to run the game through Wine or any software based off it like CrossOver, Porting Kit... etc. *Contributions are welcome ;)*.
+**A**: Steam Proton (windows compatibility layer) which is needed to run *Age* games is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that (neither Go compiler). However, it is being worked out as it is possible to run the game through Wine or any software based off it like CrossOver, Porting Kit... etc. And in end of May also will be available on Steam.
