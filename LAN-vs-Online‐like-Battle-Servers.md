@@ -6,7 +6,7 @@ Age of Empires: Definitive Edition, Age of Empires II: Definitive Edition and Ag
 
 The Battle Servers handle the logic of the matches themselves (and part of the lobby logic) including observing. They
 are included in each
-game installation. Battle Servers are independent of the main server and can hosted anywhere, including the same machine
+game installation (AoE 1-3). Battle Servers are independent of the main server and can hosted anywhere, including the same machine
 as long as the server is configured properly.
 
 ## Should I use `LAN` or `Online-like` Battle Server?
