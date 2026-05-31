@@ -13,8 +13,8 @@ as long as the server is configured properly.
 
 | Feature               | LAN                                              | Online-like                                       |
 |-----------------------|--------------------------------------------------|---------------------------------------------------|
-| Execution             | $\color{Green}{\textsf{Automatic (game)}}$       | $\color{Yellow}{\textsf{Manual (Host)}}$          |
-| Discovery             | $\color{Green}{\textsf{Automatic (game)}}$       | $\color{Yellow}{\textsf{Manual (Server)}}$        |
+| Execution             | $\color{Green}{\textsf{Automatic (game)}}$       | $\color{Green}{\textsf{Automatic (Launcher on Host)}}$          |
+| Discovery             | $\color{Green}{\textsf{Automatic (game)}}$       | $\color{Green}{\textsf{Automatic (Server)}}$        |
 | Battle Server limit   | $\color{Yellow}{\textsf{1 per game}}$            | $\color{Green}{\textsf{None}}$                    |
 | Latency               | $\color{Green}{\textsf{1-10ms}}$                 | $\color{Yellow}{\textsf{10-20ms}}$                |
 | Observing             | $\color{Orange}{\textsf{Player observing only}}$ | $\color{Green}{\textsf{Full support}}$            | |
