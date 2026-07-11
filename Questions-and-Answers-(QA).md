@@ -11,9 +11,9 @@
 ****Q**: Can I use the server without launcher?**
 
 **A**: Absolutely, you will need to make sure the system **resolves the server domain to the server IP** instead of the official one:
-* Game before late 2023: `aoe-api.reliclink.com` with server version v1.7.2 or later (experimental).
-* Game after late 2023 (before april 2025 for AoE II): `aoe-api.worldsedgelink.com`.
-* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear.
+* Game before late 2023 (except AoE 2: DE): `aoe-api.reliclink.com` with server version v1.7.2 or later (experimental).
+* Game after late 2023 (except AoE 2: DE): `aoe-api.worldsedgelink.com`.
+* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear and 'arthur-live-api.worldsedgelink.com' for macOS native build.
 * AoE III: "api.ageofempires.com" (apart from the base domain).
 * AoE IV (old): `aoeliverelease1-api.worldsedgelink.com` and aoeliverelease2-api.worldsedgelink.com.
 * AoE IV (current): `dr-activerelease1-api.worldsedgelink.com`... (the number increases as with AoE II), "ED603.playfabapi.com", "api-dr.ageofempires.com".
@@ -82,7 +82,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 | v1.7.2 - v1.9.0 | v1.7.2 - v1.9.0      | -                                                                            |
 | v1.10.X| v1.10.X | -                                                                            |
 | v1.11.X or higher | v1.11.X or higher       | Except: v1.13.X or higher with AoE IV enabled    |
-| v1.13.X or higher | v1.13.X or higher | - |
+| v1.13.X or higher | v1.13.X or higher | AoE II: DE on macOS native require v1.15.X or higher |
 
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
@@ -114,7 +114,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 * AoE II: DE: Stay on the last version for best compatbility (or at most, 1 version behind). Using older versions may require also the use of an older server version (specifically, it's data).
 * AoE IV: AE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
 
-*Note: There is experimental support for game versions older than 2024.*
+*Note: There is experimental support for game versions older than 2024 (except AoE II: DE).*
 
 ****Q**: Which other games could be supported in the future?**
 
@@ -129,9 +129,3 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 ****Q**: How do I disable the dialog that asks for confirmation when I try to run an executable/script?**
 
 **A**: You need to manually go in the properties of each `exe`/`bat` file (and their `bin` subdirectories) and [unblock](https://www.tenforums.com/tutorials/5357-unblock-file-windows-10-a.html) them.
-
-# macOS
-
-****Q**: Why is there no launcher?**
-
-**A**: Steam Proton (windows compatibility layer) which is needed to run *Age* games is not available since macOS Catalina (v10.15) and Steam no longer officially supports older versions than that (neither Go compiler). However, it is being worked out as it is possible to run the game through Wine or any software based off it like CrossOver, Porting Kit... etc. And in end of May also will be available on Steam.
