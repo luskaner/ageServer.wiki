@@ -24,4 +24,4 @@ as long as the server is configured properly.
 The LAN Battle Server is the easiest to use, but it has limitations. The Online-like Battle Server is more complex to
 use, but it has more features and is more flexible.
 
-*TL;DR: Use the LAN Battle Server unless you are having issues or need to use proper observing.*
+*TL;DR: Use the LAN Battle Server unless it is not possible, you are having issues or need to use proper observing.*
