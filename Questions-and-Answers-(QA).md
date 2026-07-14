@@ -13,7 +13,7 @@
 **A**: Absolutely, you will need to make sure the system **resolves the server domain to the server IP** instead of the official one:
 * Game before late 2023 (except AoE 2: DE): `aoe-api.reliclink.com` with server version v1.7.2 or later (experimental).
 * Game after late 2023 (except AoE 2: DE): `aoe-api.worldsedgelink.com`.
-* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear and 'arthur-live-api.worldsedgelink.com' for macOS native build.
+* AoE II after march 2025: `pb-live-release1-api.worldsedgelink.com`, `pb-live-release2-api.worldsedgelink.com`...Etc with server version v1.7.2 or later. As new release come, `pb-live-release2-api.worldsedgelink.com`, `pb-live-release3-api.worldsedgelink.com`... appear and 'arthurlive-api.worldsedgelink.com' for macOS native build.
 * AoE III: "api.ageofempires.com" (apart from the base domain).
 * AoE IV (old): `aoeliverelease1-api.worldsedgelink.com` and aoeliverelease2-api.worldsedgelink.com.
 * AoE IV (current): `dr-activerelease1-api.worldsedgelink.com`... (the number increases as with AoE II), "ED603.playfabapi.com", "api-dr.ageofempires.com".
