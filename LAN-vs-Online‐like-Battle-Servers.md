@@ -1,15 +1,15 @@
 # Compatibility
 
-Age of Empires: Definitive Edition, Age of Empires II: Definitive Edition (except the macOS version) and Age of Empires III: Definitive Edition are the only games that support (and include) LAN Battle Servers, but all support Online-like ones.
+Age of Empires: Definitive Edition, Age of Empires II: Definitive Edition (except the macOS version), and Age of Empires III: Definitive Edition are the only games that support (and include) LAN Battle Servers, but all support Online-like ones.
 
 # LAN vs Online-like Battle Servers
 
-The Battle Servers handle the logic of the matches themselves (and part of the lobby logic) including observing. They
+The Battle Servers handle the logic of the matches themselves (and part of the lobby logic), including observing. They
 are included in each
-game installation (AoE 1-3). Battle Servers are independent of the main server and can hosted anywhere, including the same machine
+game installation (AoE 1-3). Battle Servers are independent of the main server and can be hosted anywhere, including the same machine, 
 as long as the server is configured properly.
 
-## Should I use `LAN` or `Online-like` Battle Server?
+## Should I use a `LAN` or `Online-like` Battle Server?
 
 | Feature               | LAN                                              | Online-like                                       |
 |-----------------------|--------------------------------------------------|---------------------------------------------------|
@@ -24,4 +24,4 @@ as long as the server is configured properly.
 The LAN Battle Server is the easiest to use, but it has limitations. The Online-like Battle Server is more complex to
 use, but it has more features and is more flexible.
 
-*TL;DR: Use the LAN Battle Server unless it is not possible, you are having issues or need to use proper observing.*
+*TL;DR: Use the LAN Battle Server unless it is not possible, you are having issues, or need to use proper observing.*
