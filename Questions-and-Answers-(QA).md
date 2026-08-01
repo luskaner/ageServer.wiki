@@ -27,7 +27,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the server communicates with the internet?**
 
-**A**: Yes, it will act as proxy for api.ageofempires.com and cdn.ageofempires.com and will also do a DNS query for it. Nonetheless, the server will work without internet. When setting the server's authentication to other than 'disabled' it will authenticate with the official servers.
+**A**: Yes, it will act as proxy for api.ageofempires.com and cdn.ageofempires.com and will also do a DNS query for it. It will also query https://api.ipify.org to get the public IP. Nonetheless, the server will work without internet. When setting the server's authentication to other than 'disabled' it will authenticate with the official servers.
 
 ****Q**: Does the launcher communicates with the internet?**
 
