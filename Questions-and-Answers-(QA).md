@@ -110,8 +110,9 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which versions of the games are supported?**
 
-* AoE I: DE and AoE III: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
-* AoE II: DE: Stay on the last version for best compatbility (or at most, 1 version behind). Using older versions may require also the use of an older server version (specifically, it's data).
+* AoE I: DE: Stay on the last version for best compatibility (as development is, pretty much, non existent).
+* AoE II: DE: Stay on the last version for best compatibility (or at most, 1 version behind). Using older versions may require also the use of an older server version (specifically, it's data).
+* AoE III: DE: Stay on the last version for best compatibility (or at most, 1 version behind).
 * AoE IV: AE / AoM: RT: Stay 1 (or 2) versions behind for best compatibility, specially around DLC releases.
 
 *Note: There is experimental support for game versions older than 2024 (except AoE II: DE).*
