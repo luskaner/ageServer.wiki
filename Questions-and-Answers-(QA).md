@@ -2,7 +2,7 @@
 
 ****Q**: Can I play online?**
 
-**A**: You need to use an Online-like Battle Server. Alternatively, using a LAN Battle Server (if the game supports it), a third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 12 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be cross-platform support and being free so everyone can join.
+**A**: You need to use an Online-like Battle Server. Alternatively, using a LAN Battle Server (if the game supports it), a third-party VPN solution like [ZeroTier](https://www.zerotier.com/), [Radmin VPN](https://www.radmin-vpn.com/) or [Hamachi](https://vpn.net/) is needed. The solution must support **UDP broadcast** (*UDP multicast* support is recommended too), at least **support the number of users you will play together in a single network** (at least 8-12 is recommended), and **low latency for a lag-free gaming**. Other features to look for could be cross-platform support and being free so everyone can join.
 
 *Note 1: Support is not provided with these software.*
 
@@ -27,11 +27,11 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the server communicates with the internet?**
 
-**A**: Yes, it will act as proxy for api.ageofempires.com and cdn.ageofempires.com and will also do a DNS query for it. It will also query https://api.ipify.org to get the public IP. Nonetheless, the server will work without internet. When setting the server's authentication to other than 'disabled' it will authenticate with the official servers.
+**A**: Yes, by default, it will act as proxy for api.ageofempires.com and cdn.ageofempires.com and will also do a DNS query for it. It will also query https://api.ipify.org to get the public IP. When setting the server's authentication to other than 'disabled' it will authenticate with the official servers. **Nonetheless, the server will work without internet and can be set to not use it with `Internet.Enabled` as `false`.**
 
 ****Q**: Does the launcher communicates with the internet?**
 
-**A**: The only outbound connections is to check for possible hosts mappings. It will work without internet, too. It will check the domains explained in "Can I use the server without launcher?"
+**A**: The only outbound connections is to check for possible hosts mappings. It will check the domains explained in "Can I use the server without launcher?" **Nonetheless, the launcher will work without internet and can be set to not use it with `Internet` as `false`.**
 
 ****Q**: Does the server store any data?**
 
@@ -39,7 +39,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 ****Q**: Does the launcher modify any game files?**
 
-**A**: Yes (for all except AoE I: DE and AoE IV: AE), it will temporarily add the server certificate to the `cacert.pem` file.
+**A**: Yes (except AoE I: DE and AoE IV: AE), it will temporarily add the server certificate to the `cacert.pem` file.
 
 ****Q**: Can using the launcher/server get me banned?**
 
@@ -49,7 +49,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 
 **A**: There are no viruses, some antivirus can falsely detect some binaries as virus, specially those antivirus with careless use of AI. Being programmed in Go, some antivirus detect it as malware. Also, the launcher binaries are more likely to be detected due to modifying the host file and the certificate store. You may use [VirusTotal](https://virustotal.com) to check with multiple antivirus and see that the vast majority (90%+) of Antiviruses do not flag it as a virus. If you are still not convinced, as this is an open-source project, you may review the code and build it yourself.
 
-****Q**: What do all the binaries in server/launcher/battle-server-launcher archives do?**
+****Q**: What do all the binaries in `server`/`launcher`/`battle-server-launcher`/ archives do?**
 
 **A**: Look for the respective README.md files:
 * [Launcher](https://github.com/luskaner/ageLANServer/tree/main/launcher):
@@ -60,6 +60,7 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 * [Battle-Server-Manager](https://github.com/luskaner/ageLANServer/tree/main/battle-server-manager).
 * [Server](https://github.com/luskaner/ageLANServer/tree/main/server):
   * [GenCert](https://github.com/luskaner/ageLANServer/tree/main/server-genCert).
+  * [Config GUI](https://github.com/luskaner/ageLANServer/tree/main/gui/config/server).
 
 ****Q**: What do you mean with a "custom launcher"?**
 
@@ -81,8 +82,9 @@ Also, you must **trust the server certificate** (as stored in `resources/certifi
 | v1.5.X - v1.7.1  | v1.5.X - v1.7.1        | -                                                                            |
 | v1.7.2 - v1.9.0 | v1.7.2 - v1.9.0      | -                                                                            |
 | v1.10.X| v1.10.X | -                                                                            |
-| v1.11.X or higher | v1.11.X or higher       | Except: v1.13.X or higher with AoE IV enabled    |
-| v1.13.X or higher | v1.13.X or higher | AoE II: DE on macOS native require v1.15.X or higher |
+| v1.11.X - v1.16.X | v1.11.X - v1.16.X      | Except: v1.13.X or higher with AoE IV enabled    |
+| v1.13.X - v1.16.X  | v1.13.X - v1.16.X  | AoE II: DE on macOS native require v1.15.X or higher |
+| v2.0.0 or higher | v2.0.0 or higher | - |
 
 Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) if you **need** to use an older version.
 
@@ -96,6 +98,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
   * TCP: 443 (Inbound, Fixed) - interfaces depending on the `Games.<game>.Hosts` set in the config.
   * UDP: 31978 (Inbound, Configurable) - if `[Announcement].Enabled` is true; *same interfaces as the previous.*
   * UDP: 31978 (Multicast, Inbound, Configurable) - if `[Announcement].Enabled` and `[Announcement].Multicast` are true; *same interfaces as the previous.*
+  * TCP: Configurable (random by default) ports if enabling the embedded Battle Server.
 * Launcher: 
   * TCP 443 (Unicast, Outbound): 
     * `ServerHost` (Configurable) - `ServerHost` is auto if launcher started the server, otherwise `[Server].Host` set.
