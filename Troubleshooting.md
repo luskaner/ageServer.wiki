@@ -70,6 +70,12 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: If you run `server` through the file explorer, it will run in the background without a window. If you want to see the output either run `server-....sh` or run `server` through a terminal.
 
+## MacOS
+
+****Q**: I get a desync error when playing with other Windows or Linux players on AoE II: DE, how do I fix it?**
+
+**A**: The native macOS port of AoE II: DE is only compatible with other players with the same exact game. If you want to play with Windows or Linux users, use CrossOver, or any Wine-based solution.
+
 # Age of Empires: Definitive Edition
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
