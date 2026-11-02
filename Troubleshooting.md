@@ -70,12 +70,6 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 
 **A**: If you run `server` through the file explorer, it will run in the background without a window. If you want to see the output either run `server-....sh` or run `server` through a terminal.
 
-## MacOS
-
-****Q**: I get a desync error when playing with other Windows or Linux players on AoE II: DE, how do I fix it?**
-
-**A**: The native macOS port of AoE II: DE is only compatible with other players with the same exact game. If you want to play with Windows or Linux users, use CrossOver, or any Wine-based solution.
-
 # Age of Empires: Definitive Edition
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
@@ -87,6 +81,8 @@ Also, do a manual cleanup just in case: Open the windows hosts file (`c:\Windows
 **A**: Look at the answer `I don't have the option to select "Use Local LAN server"...` for AoE II.
 
 # Age of Empires II: Definitive Edition
+
+## General
 
 ****Q**: Why do I receive an error when trying to host a lobby?**
 
@@ -109,6 +105,12 @@ If nothing else works, you will need to host the lobby with another PC or use On
 ****Q**: The mod browser does not work, how do I install mods?**
 
 **A**: You can only search and install mods online when using the official launcher. If you want to use them on other profiles when not using the official launcher, simply copy a given mod folder from `%userprofile%\Age of Empires 2 DE\<profileIdSource>\mods\subscribed` to `%userprofile%\Age of Empires 2 DE\<profileIdDestination>\mods\subscribed` and `%userprofile%\Age of Empires 2 DE\<profileIdSource>\mods\mod_status.json` to `%userprofile%\Age of Empires 2 DE\<profileIdDestination>\mods\mod-status.json` (in this case the best would be to merge into the existing mods or it will be overriden). See [here](https://support.ageofempires.com/hc/en-us/articles/360050397471-Scenario-Mods-Download-and-Installation-Instructions) for more information.
+
+## macOS
+
+****Q**: I get a desync error when playing with other Windows or Linux players, how do I fix it?**
+
+**A**: The native macOS port is only compatible with other players with the same exact game. If you want to play with Windows or Linux users, use CrossOver, or any Wine-based solution.
 
 # Age of Empires III: Definitive Edition
 
