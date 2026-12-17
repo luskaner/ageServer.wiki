@@ -122,7 +122,7 @@ Open a new [issue](https://github.com/luskaner/ageLANServer/issues/new/choose) i
 
 ****Q**: Which other games could be supported in the future?**
 
-**A**: None, as original versions or previous remasters are out of scope.
+**A**: Other Relic games can be supported, like Company of Heroes: 2, Company of Heroes: 3, Warhammer 40000: Dawn of War - Definitive Edition and Warhammer 40000: Dawn of War III
 
 ****Q**: Why is there no console version of the launcher?**
 
